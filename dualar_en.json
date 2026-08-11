@@ -1,0 +1,816 @@
+{
+ "kategoriler": {
+  "namaz": {
+   "ad": "PRAYER SURAHS AND SUPPLICATIONS",
+   "alt": "Surahs and supplications recited in prayer — 29 items"
+  },
+  "gunluk": {
+   "ad": "DAILY SUPPLICATIONS",
+   "alt": "Supplications recited in daily life"
+  },
+  "koruyucu": {
+   "ad": "PROTECTIVE SUPPLICATIONS",
+   "alt": "Ayat al-Kursi and protective surahs"
+  },
+  "zikirler": {
+   "ad": "DHIKR AND TASBIH",
+   "alt": "Daily remembrance and glorification phrases"
+  },
+  "esma": {
+   "ad": "THE 99 NAMES OF ALLAH (ASMA UL HUSNA)",
+   "alt": "The 99 beautiful names of Allah"
+  }
+ },
+ "dualar": {
+  "sure-fatiha": {
+   "ad": "Al-Fatiha",
+   "anlam": "In the name of Allah, the Entirely Merciful, the Especially Merciful. [All] praise is [due] to Allah, Lord of the worlds - The Entirely Merciful, the Especially Merciful, Sovereign of the Day of Recompense. It is You we worship and You we ask for help. Guide us to the straight path - The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.",
+   "kaynak": "Surat al-Fatiha (7 verses) — revealed in Makkah; the opening surah of the Qur'an."
+  },
+  "sure-fil": {
+   "ad": "Al-Fil",
+   "anlam": "Have you not considered, [O Muhammad], how your Lord dealt with the companions of the elephant? Did He not make their plan into misguidance? And He sent against them birds in flocks, Striking them with stones of hard clay, And He made them like eaten straw.",
+   "kaynak": "Surat al-Fil (5 verses) — revealed in Makkah."
+  },
+  "sure-kureys": {
+   "ad": "Quraysh",
+   "anlam": "For the accustomed security of the Quraysh - Their accustomed security [in] the caravan of winter and summer - Let them worship the Lord of this House, Who has fed them, [saving them] from hunger and made them safe, [saving them] from fear.",
+   "kaynak": "Surat Quraysh (4 verses) — revealed in Makkah."
+  },
+  "sure-maun": {
+   "ad": "Al-Ma'un",
+   "anlam": "Have you seen the one who denies the Recompense? For that is the one who drives away the orphan And does not encourage the feeding of the poor. So woe to those who pray [But] who are heedless of their prayer - Those who make show [of their deeds] And withhold [simple] assistance.",
+   "kaynak": "Surat al-Ma'un (7 verses) — revealed in Makkah."
+  },
+  "sure-kevser": {
+   "ad": "Al-Kawthar",
+   "anlam": "Indeed, We have granted you, [O Muhammad], al-Kawthar. So pray to your Lord and sacrifice [to Him alone]. Indeed, your enemy is the one cut off.",
+   "kaynak": "Surat al-Kawthar (3 verses) — revealed in Makkah."
+  },
+  "sure-kafirun": {
+   "ad": "Al-Kafirun",
+   "anlam": "Say, \"O disbelievers, I do not worship what you worship. Nor are you worshippers of what I worship. Nor will I be a worshipper of what you worship. Nor will you be worshippers of what I worship. For you is your religion, and for me is my religion.\"",
+   "kaynak": "Surat al-Kafirun (6 verses) — revealed in Makkah."
+  },
+  "sure-nasr": {
+   "ad": "An-Nasr",
+   "anlam": "When the victory of Allah has come and the conquest, And you see the people entering into the religion of Allah in multitudes, Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of repentance.",
+   "kaynak": "Surat an-Nasr (3 verses) — revealed in Madinah."
+  },
+  "sure-tebbet": {
+   "ad": "Tabbat (Al-Masad)",
+   "anlam": "May the hands of Abu Lahab be ruined, and ruined is he. His wealth will not avail him or that which he gained. He will [enter to] burn in a Fire of [blazing] flame And his wife [as well] - the carrier of firewood. Around her neck is a rope of [twisted] fiber.",
+   "kaynak": "Surat Tabbat (al-Masad) (5 verses) — revealed in Makkah."
+  },
+  "sure-ihlas": {
+   "ad": "Al-Ikhlas",
+   "anlam": "Say, \"He is Allah, [who is] One, Allah, the Eternal Refuge. He neither begets nor is born, Nor is there to Him any equivalent.\"",
+   "kaynak": "Surat al-Ikhlas (4 verses) — revealed in Makkah."
+  },
+  "sure-felak": {
+   "ad": "Al-Falaq",
+   "anlam": "Say, \"I seek refuge in the Lord of daybreak From the evil of that which He created And from the evil of darkness when it settles And from the evil of the blowers in knots And from the evil of an envier when he envies.\"",
+   "kaynak": "Surat al-Falaq (5 verses) — revealed in Madinah."
+  },
+  "sure-nas": {
+   "ad": "An-Nas",
+   "anlam": "Say, \"I seek refuge in the Lord of mankind, The Sovereign of mankind. The God of mankind, From the evil of the retreating whisperer - Who whispers [evil] into the breasts of mankind - From among the jinn and mankind.\"",
+   "kaynak": "Surat an-Nas (6 verses) — revealed in Madinah."
+  },
+  "sure-asr": {
+   "ad": "Al-Asr",
+   "anlam": "By time, Indeed, mankind is in loss, Except for those who have believed and done righteous deeds and advised each other to truth and advised each other to patience.",
+   "kaynak": "Surat al-Asr (3 verses) — revealed in Makkah."
+  },
+  "sure-tin": {
+   "ad": "At-Tin",
+   "anlam": "By the fig and the olive And [by] Mount Sinai And [by] this secure city [Makkah], We have certainly created man in the best of stature; Then We return him to the lowest of the low, Except for those who believe and do righteous deeds, for they will have a reward uninterrupted. So what yet causes you to deny the Recompense? Is not Allah the most just of judges?",
+   "kaynak": "Surat at-Tin (8 verses) — revealed in Makkah."
+  },
+  "sure-kadir": {
+   "ad": "Al-Qadr",
+   "anlam": "Indeed, We sent the Qur'an down during the Night of Decree. And what can make you know what is the Night of Decree? The Night of Decree is better than a thousand months. The angels and the Spirit descend therein by permission of their Lord for every matter. Peace it is until the emergence of dawn.",
+   "kaynak": "Surat al-Qadr (5 verses) — revealed in Makkah."
+  },
+  "sure-duha": {
+   "ad": "Ad-Duha",
+   "anlam": "By the morning brightness And [by] the night when it covers with darkness, Your Lord has not taken leave of you, [O Muhammad], nor has He detested [you]. And the Hereafter is better for you than the first [life]. And your Lord is going to give you, and you will be satisfied.",
+   "kaynak": "Surat ad-Duha (first 5 of 11 verses) — revealed in Makkah."
+  },
+  "sure-insirah": {
+   "ad": "Ash-Sharh (Al-Inshirah)",
+   "anlam": "Did We not expand for you, [O Muhammad], your breast? And We removed from you your burden Which had weighed upon your back And raised high for you your repute. For indeed, with hardship [will be] ease. Indeed, with hardship [will be] ease. So when you have finished [your duties], then stand up [for worship]. And to your Lord direct [your] longing.",
+   "kaynak": "Surat ash-Sharh (al-Inshirah) (8 verses) — revealed in Makkah."
+  },
+  "sure-adiyat": {
+   "ad": "Al-Adiyat",
+   "anlam": "By the racers, panting, And the producers of sparks [when] striking And the chargers at dawn, Stirring up thereby [clouds of] dust, Arriving thereby in the center collectively,",
+   "kaynak": "Surat al-Adiyat (first 5 of 11 verses) — revealed in Makkah."
+  },
+  "sure-zilzal": {
+   "ad": "Az-Zalzalah",
+   "anlam": "When the earth is shaken with its [final] earthquake And the earth discharges its burdens And man says, \"What is [wrong] with it?\" - That Day, it will report its news Because your Lord has commanded it.",
+   "kaynak": "Surat az-Zalzalah (first 5 of 8 verses) — revealed in Madinah."
+  },
+  "sure-tekasur": {
+   "ad": "At-Takathur",
+   "anlam": "Competition in [worldly] increase diverts you Until you visit the graveyards. No! You are going to know. Then no! You are going to know.",
+   "kaynak": "Surat at-Takathur (first 4 of 8 verses) — revealed in Makkah."
+  },
+  "sure-humeze": {
+   "ad": "Al-Humazah",
+   "anlam": "Woe to every scorner and mocker Who collects wealth and [continuously] counts it. He thinks that his wealth will make him immortal. No! He will surely be thrown into the Crusher.",
+   "kaynak": "Surat al-Humazah (first 4 of 9 verses) — revealed in Makkah."
+  },
+  "nduasi-eûzü-besmele": {
+   "ad": "Isti’adhah and Basmala",
+   "anlam": "I seek refuge in Allah from Satan, the accursed. In the name of Allah, the Entirely Merciful, the Especially Merciful.",
+   "kaynak": "Recited at the beginning of the prayer and before reciting the Qur'an."
+  },
+  "nduasi-subhaneke": {
+   "ad": "Thana (Subhanaka)",
+   "anlam": "O Allah, glory be to You, and praise be to You. Blessed is Your name, and exalted is Your majesty. There is no god but You.",
+   "kaynak": "Recited at the beginning of the prayer, after the opening takbir."
+  },
+  "nduasi-ettehiyyatu": {
+   "ad": "Tashahhud",
+   "anlam": "All verbal, physical, and financial acts of worship belong to Allah. Peace, mercy, and blessings of Allah be upon you, O Prophet. Peace be upon us and upon the righteous servants of Allah. I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and messenger.",
+   "kaynak": "Recited in every sitting (qa'dah) of the prayer."
+  },
+  "nduasi-allahumme-salli": {
+   "ad": "Allahumma Salli",
+   "anlam": "O Allah, send blessings upon Muhammad and upon the family of Muhammad, as You sent blessings upon Ibrahim and the family of Ibrahim. Indeed, You are Praiseworthy and Glorious.",
+   "kaynak": "Recited in the final sitting, after the Tashahhud."
+  },
+  "nduasi-allahumme-barik": {
+   "ad": "Allahumma Barik",
+   "anlam": "O Allah, grant blessings to Muhammad and to the family of Muhammad, as You granted blessings to Ibrahim and the family of Ibrahim. Indeed, You are Praiseworthy and Glorious.",
+   "kaynak": "Recited immediately after the Allahumma Salli supplication."
+  },
+  "nduasi-rabbena-atina": {
+   "ad": "Rabbana Atina",
+   "anlam": "Our Lord, give us in this world [that which is] good and in the Hereafter [that which is] good and protect us from the punishment of the Fire.",
+   "kaynak": "Surat al-Baqarah, verse 201 — recited in the final sitting before the salam."
+  },
+  "nduasi-rabbenagfirli": {
+   "ad": "Rabbana-ghfir Li",
+   "anlam": "Our Lord, forgive me and my parents and the believers the Day the account is established.\"",
+   "kaynak": "Surat Ibrahim, verse 41 — one of the supplications that may be recited in the final sitting."
+  },
+  "nduasi-kunut-1": {
+   "ad": "Qunut Supplication (1)",
+   "anlam": "O Allah, we seek Your help, we ask for Your forgiveness, and we seek Your guidance. We believe in You, we turn to You in repentance, and we rely upon You. We praise You for every good, we thank You and are not ungrateful to You, and we forsake and turn away from whoever disobeys You.",
+   "kaynak": "Recited in the third rak'ah of the Witr prayer."
+  },
+  "nduasi-kunut-2": {
+   "ad": "Qunut Supplication (2)",
+   "anlam": "O Allah, You alone we worship, and for You alone we pray and prostrate. To You alone we hasten to serve, and for You we strive. We hope for Your mercy and fear Your punishment. Indeed, Your punishment overtakes the disbelievers.",
+   "kaynak": "Recited in the third rak'ah of the Witr prayer, after the first Qunut supplication."
+  },
+  "gunluk-yemek-once": {
+   "ad": "Before Eating",
+   "anlam": "In the name of Allah (I begin).",
+   "kaynak": "Recited when starting a meal."
+  },
+  "gunluk-yemek-sonra": {
+   "ad": "After Eating",
+   "anlam": "Praise be to Allah, who has fed us, given us drink, and made us Muslims.",
+   "kaynak": "Recited after finishing a meal."
+  },
+  "gunluk-bereket": {
+   "ad": "Supplication for Blessing",
+   "anlam": "O Allah, bless for us what You have provided us, and protect us from the punishment of the Fire.",
+   "kaynak": "Recited for the provisions and blessings [given by Allah] to be blessed."
+  },
+  "gunluk-sabah-duasi": {
+   "ad": "Morning Supplication",
+   "anlam": "We have entered the morning, and with it all sovereignty belongs to Allah. Praise be to Allah. There is no god but Allah, alone, without partner.",
+   "kaynak": "Recommended to be recited after the Fajr prayer."
+  },
+  "gunluk-aksam-duasi": {
+   "ad": "Evening Supplication",
+   "anlam": "We have entered the evening, and with it all sovereignty belongs to Allah. Praise be to Allah. There is no god but Allah, alone, without partner.",
+   "kaynak": "Recommended to be recited after the Maghrib prayer."
+  },
+  "gunluk-yolculuk": {
+   "ad": "Travel Supplication",
+   "anlam": "Exalted is He who has subjected this to us, and we could not have [otherwise] subdued it. And indeed we, to our Lord, will [surely] return.",
+   "kaynak": "Surat az-Zukhruf, verses 13-14 — recited when setting out on a journey."
+  },
+  "gunluk-eve-girerken": {
+   "ad": "Entering the Home",
+   "anlam": "In the name of Allah we enter, and in the name of Allah we leave, and upon Allah, our Lord, we place our trust.",
+   "kaynak": "Recited when entering the home."
+  },
+  "gunluk-evden-cikarken": {
+   "ad": "Leaving the Home",
+   "anlam": "In the name of Allah, I place my trust in Allah. There is no power and no strength except with Allah.",
+   "kaynak": "Recited when leaving the home."
+  },
+  "gunluk-uyumadan-once": {
+   "ad": "Before Sleeping",
+   "anlam": "O Allah, in Your name I die and I live (I sleep and I wake).",
+   "kaynak": "Recited upon lying down to sleep."
+  },
+  "gunluk-uyaninca": {
+   "ad": "Upon Waking",
+   "anlam": "Praise be to Allah, who gave us life after having caused us to die (who woke us after having put us to sleep), and to Him is the return.",
+   "kaynak": "Recited upon waking from sleep."
+  },
+  "gunluk-abdest": {
+   "ad": "Ablution Supplication",
+   "anlam": "O Allah, make me among those who repent often and among those who purify themselves.",
+   "kaynak": "Recommended to be recited during and after performing the ablution (wudu)."
+  },
+  "gunluk-camiye-girerken": {
+   "ad": "Entering the Mosque",
+   "anlam": "O Allah, open the gates of Your mercy for me.",
+   "kaynak": "Recited when entering the mosque with the right foot."
+  },
+  "gunluk-camiden-cikarken": {
+   "ad": "Leaving the Mosque",
+   "anlam": "O Allah, I ask You for Your grace and favor.",
+   "kaynak": "Recited when leaving the mosque with the left foot."
+  },
+  "gunluk-yagmur": {
+   "ad": "Supplication for Rain",
+   "anlam": "O Allah, [send] a beneficial, abundant rain.",
+   "kaynak": "It is sunnah to recite this while it is raining."
+  },
+  "gunluk-hastalik": {
+   "ad": "Supplication for the Sick",
+   "anlam": "O Allah, Lord of mankind, remove the affliction and grant healing, for You are the Healer; there is no healing except Your healing — a healing that leaves no illness behind.",
+   "kaynak": "A hadith-based supplication recommended to be recited when visiting the sick."
+  },
+  "gunluk-sifa": {
+   "ad": "Supplication for Healing",
+   "anlam": "And when I am ill, it is He who cures me",
+   "kaynak": "Surat ash-Shu'ara, verse 80 — recited with the intention of seeking healing."
+  },
+  "koruyucu-ayetel-kursi": {
+   "ad": "Ayat al-Kursi",
+   "anlam": "Allah - there is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+   "kaynak": "Surat al-Baqarah, verse 255 — it is virtuous to recite it after every prayer."
+  },
+  "koruyucu-amenerrasulu": {
+   "ad": "Amana ar-Rasulu",
+   "anlam": "The Messenger has believed in what was revealed to him from his Lord, and [so have] the believers. All of them have believed in Allah and His angels and His books and His messengers, [saying], \"We make no distinction between any of His messengers.\" And they say, \"We hear and we obey. [We seek] Your forgiveness, our Lord, and to You is the [final] destination.\" Allah does not charge a soul except [with that within] its capacity. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. \"Our Lord, do not impose blame upon us if we have forgotten or erred. Our Lord, and lay not upon us a burden like that which You laid upon those before us. Our Lord, and burden us not with that which we have no ability to bear. And pardon us; and forgive us; and have mercy upon us. You are our protector, so give us victory over the disbelieving people.\"",
+   "kaynak": "Surat al-Baqarah, verses 285-286."
+  },
+  "koruyucu-ihlas-k": {
+   "ad": "Surat al-Ikhlas",
+   "anlam": "Say, \"He is Allah, [who is] One, Allah, the Eternal Refuge. He neither begets nor is born, Nor is there to Him any equivalent.\"",
+   "kaynak": "Surat al-Ikhlas (4 verses)."
+  },
+  "koruyucu-felak-k": {
+   "ad": "Surat al-Falaq",
+   "anlam": "Say, \"I seek refuge in the Lord of daybreak From the evil of that which He created And from the evil of darkness when it settles And from the evil of the blowers in knots And from the evil of an envier when he envies.\"",
+   "kaynak": "Surat al-Falaq (5 verses)."
+  },
+  "koruyucu-nas-k": {
+   "ad": "Surat an-Nas",
+   "anlam": "Say, \"I seek refuge in the Lord of mankind, The Sovereign of mankind. The God of mankind, From the evil of the retreating whisperer - Who whispers [evil] into the breasts of mankind - From among the jinn and mankind.\"",
+   "kaynak": "Surat an-Nas (6 verses)."
+  },
+  "koruyucu-fatiha-k": {
+   "ad": "Surat al-Fatiha",
+   "anlam": "In the name of Allah, the Entirely Merciful, the Especially Merciful. [All] praise is [due] to Allah, Lord of the worlds - The Entirely Merciful, the Especially Merciful, Sovereign of the Day of Recompense. It is You we worship and You we ask for help. Guide us to the straight path - The path of those upon whom You have bestowed favor, not of those who have evoked [Your] anger or of those who are astray.",
+   "kaynak": "Surat al-Fatiha (7 verses)."
+  },
+  "zikir-istigfar": {
+   "ad": "Istighfar (Seeking Forgiveness)",
+   "anlam": "I seek the forgiveness of Allah the Almighty, besides whom there is no god, the Ever-Living, the Sustainer, and I turn to Him in repentance.",
+   "kaynak": "A daily remembrance (dhikr); it is recommended to repeat it often morning and evening."
+  },
+  "zikir-salavat": {
+   "ad": "Salawat (Blessings upon the Prophet)",
+   "anlam": "O Allah, send blessings and peace upon our master Muhammad, his family, and his companions.",
+   "kaynak": "It is recommended to recite it often on Fridays and on every occasion."
+  },
+  "zikir-kelime-i-tevhid": {
+   "ad": "Kalimat at-Tawhid",
+   "anlam": "There is no god but Allah; Muhammad is the messenger of Allah.",
+   "kaynak": "The fundamental declaration of Islam; frequently repeated in daily remembrance."
+  },
+  "zikir-kelime-i-sehadet": {
+   "ad": "Kalimat ash-Shahadah",
+   "anlam": "I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and messenger.",
+   "kaynak": "The testimony of faith; it also appears in the call to prayer (adhan) and in the prayer itself."
+  },
+  "zikir-subhanallah": {
+   "ad": "Subhanallah",
+   "anlam": "Glory be to Allah.",
+   "kaynak": "Recited 33 times in the tasbih after the prayer."
+  },
+  "zikir-elhamdulillah": {
+   "ad": "Alhamdulillah",
+   "anlam": "Praise be to Allah.",
+   "kaynak": "Recited 33 times in the tasbih after the prayer."
+  },
+  "zikir-allahuekber": {
+   "ad": "Allahu Akbar",
+   "anlam": "Allah is the Greatest.",
+   "kaynak": "Recited 34 times in the tasbih after the prayer."
+  },
+  "zikir-lahavle": {
+   "ad": "La Hawla",
+   "anlam": "There is no power and no strength except with Allah.",
+   "kaynak": "Recommended to be recited in times of hardship and difficulty; known as one of the treasures of Paradise."
+  },
+  "esma-01": {
+   "ad": "Allah",
+   "anlam": "The One besides whom there is no god; the Divine Being who possesses all names and attributes.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-02": {
+   "ad": "Ar-Rahman",
+   "anlam": "The Most Merciful, who shows mercy to all creation in this world without distinction between believer and disbeliever.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-03": {
+   "ad": "Ar-Rahim",
+   "anlam": "The Especially Merciful, who shows special mercy to the believers alone in the Hereafter.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-04": {
+   "ad": "Al-Malik",
+   "anlam": "The King, the true and sole owner of all dominion and the universe.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-05": {
+   "ad": "Al-Quddus",
+   "anlam": "The Most Holy, utterly free from every deficiency and flaw.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-06": {
+   "ad": "As-Salam",
+   "anlam": "The Source of Peace, who delivers His servants to safety from every danger and affliction.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-07": {
+   "ad": "Al-Mu'min",
+   "anlam": "The Granter of Security, who gives His servants assurance and keeps His promise.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-08": {
+   "ad": "Al-Muhaymin",
+   "anlam": "The Guardian, who watches over and protects all creation, holding it under His control.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-09": {
+   "ad": "Al-Aziz",
+   "anlam": "The Almighty, possessor of might and honor, who can never be overcome.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-10": {
+   "ad": "Al-Jabbar",
+   "anlam": "The Compeller, who has the power to bring about whatever He wills and who sets all things right.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-11": {
+   "ad": "Al-Mutakabbir",
+   "anlam": "The Supreme in Greatness, who has no equal or likeness in majesty.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-12": {
+   "ad": "Al-Khaliq",
+   "anlam": "The Creator, who brings everything into existence from nothing.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-13": {
+   "ad": "Al-Bari'",
+   "anlam": "The Evolver, who creates His creatures free of defect, each distinct from the other.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-14": {
+   "ad": "Al-Musawwir",
+   "anlam": "The Fashioner of Forms, who gives every creature the shape and characteristics He wills.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-15": {
+   "ad": "Al-Ghaffar",
+   "anlam": "The Ever-Forgiving, who forgives the sins of His servants again and again.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-16": {
+   "ad": "Al-Qahhar",
+   "anlam": "The All-Subduer, who has absolute supremacy over everything and everyone.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-17": {
+   "ad": "Al-Wahhab",
+   "anlam": "The Bestower, who gives abundantly without expecting anything in return.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-18": {
+   "ad": "Ar-Razzaq",
+   "anlam": "The Provider, who supplies sustenance to all living beings.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-19": {
+   "ad": "Al-Fattah",
+   "anlam": "The Opener, who resolves every difficulty and judges between His creation.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-20": {
+   "ad": "Al-Alim",
+   "anlam": "The All-Knowing, who fully knows everything hidden and manifest, past and future.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-21": {
+   "ad": "Al-Qabid",
+   "anlam": "The Constrictor, who tightens provision for whomever He wills.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-22": {
+   "ad": "Al-Basit",
+   "anlam": "The Expander, who broadens provision for whomever He wills.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-23": {
+   "ad": "Al-Khafid",
+   "anlam": "The Abaser, who lowers whomever He wills and reduces their rank.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-24": {
+   "ad": "Ar-Rafi'",
+   "anlam": "The Exalter, who raises up whomever He wills and increases their honor.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-25": {
+   "ad": "Al-Mu'izz",
+   "anlam": "The Bestower of Honor, who grants might and honor to whomever He wills.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-26": {
+   "ad": "Al-Mudhill",
+   "anlam": "The Humiliator, who brings whomever He wills into disgrace and lowliness.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-27": {
+   "ad": "As-Sami’",
+   "anlam": "The All-Hearing, who perfectly hears every sound and everything.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-28": {
+   "ad": "Al-Basir",
+   "anlam": "The All-Seeing, who perfectly sees everything, down to its most hidden detail.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-29": {
+   "ad": "Al-Hakam",
+   "anlam": "The Judge, who rules between His creation, the absolute arbiter.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-30": {
+   "ad": "Al-'Adl",
+   "anlam": "The Utterly Just, who possesses absolute justice and never commits injustice.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-31": {
+   "ad": "Al-Latif",
+   "anlam": "The Most Subtle, who knows even the finest details, possessor of grace and kindness.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-32": {
+   "ad": "Al-Khabir",
+   "anlam": "The All-Aware, who is informed of the inner reality and hidden states of everything.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-33": {
+   "ad": "Al-Halim",
+   "anlam": "The Forbearing, who treats His servants gently and does not hasten to punish.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-34": {
+   "ad": "Al-Azim",
+   "anlam": "The Magnificent, whose greatness has no equal or limit.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-35": {
+   "ad": "Al-Ghafur",
+   "anlam": "The Much-Forgiving, who abundantly covers and forgives sins.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-36": {
+   "ad": "Ash-Shakur",
+   "anlam": "The Most Appreciative, who grants abundant reward for even a small deed.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-37": {
+   "ad": "Al-'Aliyy",
+   "anlam": "The Most High, exalted in His Essence, attributes, and power.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-38": {
+   "ad": "Al-Kabir",
+   "anlam": "The Greatest, greater than everything and everyone, the most exalted.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-39": {
+   "ad": "Al-Hafiz",
+   "anlam": "The Preserver, who protects, watches over, and safeguards everything.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-40": {
+   "ad": "Al-Muqit",
+   "anlam": "The Sustainer, who ordains the provision and needs of all creation.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-41": {
+   "ad": "Al-Hasib",
+   "anlam": "The Reckoner, who fully accounts for His servants' deeds and suffices for everyone.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-42": {
+   "ad": "Al-Jalil",
+   "anlam": "The Majestic, possessor of glory, grandeur, and majesty.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-43": {
+   "ad": "Al-Karim",
+   "anlam": "The Most Generous, abundant in honor and grace.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-44": {
+   "ad": "Ar-Raqib",
+   "anlam": "The Watchful, who constantly observes everything and everyone.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-45": {
+   "ad": "Al-Mujib",
+   "anlam": "The Responsive, who answers the supplications made to Him.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-46": {
+   "ad": "Al-Wasi'",
+   "anlam": "The All-Encompassing, whose knowledge, mercy, and power embrace everything.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-47": {
+   "ad": "Al-Hakim",
+   "anlam": "The All-Wise, whose every act is wise and perfectly fitting.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-48": {
+   "ad": "Al-Wadud",
+   "anlam": "The Most Loving, who loves His servants greatly and is greatly loved by them.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-49": {
+   "ad": "Al-Majid",
+   "anlam": "The Glorious, exalted in honor, dignity, and generosity.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-50": {
+   "ad": "Al-Ba'ith",
+   "anlam": "The Resurrector, who raises the dead and gives them new life.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-51": {
+   "ad": "Ash-Shahid",
+   "anlam": "The Witness, who witnesses everything, from whom nothing remains hidden.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-52": {
+   "ad": "Al-Haqq",
+   "anlam": "The Truth, the absolute reality whose existence never changes.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-53": {
+   "ad": "Al-Wakil",
+   "anlam": "The Trustee, in whom trust is placed and who undertakes the affairs of His servants.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-54": {
+   "ad": "Al-Qawiyy",
+   "anlam": "The Most Strong, possessor of infinite and unlimited strength.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-55": {
+   "ad": "Al-Matin",
+   "anlam": "The Firm, unshakeable in His power, utterly steadfast.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-56": {
+   "ad": "Al-Waliyy",
+   "anlam": "The Protecting Friend, the ally, helper, and protector of the believers.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-57": {
+   "ad": "Al-Hamid",
+   "anlam": "The Praiseworthy, worthy of all praise.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-58": {
+   "ad": "Al-Muhsi",
+   "anlam": "The Reckoner of All Things, who counts and knows everything, one by one.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-59": {
+   "ad": "Al-Mubdi'",
+   "anlam": "The Originator, who brings creation into existence without any precedent.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-60": {
+   "ad": "Al-Mu'id",
+   "anlam": "The Restorer, who recreates His creation after having caused it to perish.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-61": {
+   "ad": "Al-Muhyi",
+   "anlam": "The Giver of Life, who bestows life and revives.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-62": {
+   "ad": "Al-Mumit",
+   "anlam": "The Bringer of Death, who creates death and causes living beings to die.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-63": {
+   "ad": "Al-Hayy",
+   "anlam": "The Ever-Living, alive from eternity to eternity, undying.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-64": {
+   "ad": "Al-Qayyum",
+   "anlam": "The Self-Subsisting Sustainer, whose existence depends on nothing, and who sustains all things.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-65": {
+   "ad": "Al-Wajid",
+   "anlam": "The Finder, who finds whatever He wills whenever He wills, in need of nothing.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-66": {
+   "ad": "Al-Maajid",
+   "anlam": "The Noble, exalted in glory, honor, and worth.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-67": {
+   "ad": "Al-Wahid",
+   "anlam": "The One, unique in His Essence and attributes, without equal or likeness.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-68": {
+   "ad": "As-Samad",
+   "anlam": "The Eternal Refuge, in need of nothing, while everything is in need of Him.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-69": {
+   "ad": "Al-Qadir",
+   "anlam": "The All-Capable, who has power to do whatever He wills, however He wills.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-70": {
+   "ad": "Al-Muqtadir",
+   "anlam": "The All-Determiner, whose power is fully sufficient over everything.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-71": {
+   "ad": "Al-Muqaddim",
+   "anlam": "The Expediter, who brings forward and advances whomever He wills.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-72": {
+   "ad": "Al-Mu'akhkhir",
+   "anlam": "The Delayer, who holds back and postpones whomever He wills.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-73": {
+   "ad": "Al-Awwal",
+   "anlam": "The First, whose existence has no beginning, eternal in the past.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-74": {
+   "ad": "Al-Akhir",
+   "anlam": "The Last, whose existence has no end, eternal in the future.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-75": {
+   "ad": "Az-Zahir",
+   "anlam": "The Manifest, whose existence is made utterly clear through His signs.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-76": {
+   "ad": "Al-Batin",
+   "anlam": "The Hidden, whose Essence cannot be fully grasped by reason or the senses.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-77": {
+   "ad": "Al-Wali",
+   "anlam": "The Governor, who rules and administers the entire universe.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-78": {
+   "ad": "Al-Muta'ali",
+   "anlam": "The Most Exalted, far above every deficiency in His Essence and attributes.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-79": {
+   "ad": "Al-Barr",
+   "anlam": "The Source of All Goodness, abundant in kindness, benevolence, and grace.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-80": {
+   "ad": "At-Tawwab",
+   "anlam": "The Ever-Relenting, who abundantly accepts repentance.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-81": {
+   "ad": "Al-Muntaqim",
+   "anlam": "The Avenger, who justly punishes wrongdoers.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-82": {
+   "ad": "Al-Afuww",
+   "anlam": "The Pardoner, who forgives sins and erases even their trace.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-83": {
+   "ad": "Ar-Ra'uf",
+   "anlam": "The Most Kind, exceedingly compassionate and merciful to His servants.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-84": {
+   "ad": "Malik al-Mulk",
+   "anlam": "The Owner of All Sovereignty, the true and sole possessor of dominion, who gives and takes it as He wills.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-85": {
+   "ad": "Dhu al-Jalali wa al-Ikram",
+   "anlam": "Possessor of Majesty and Generosity.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-86": {
+   "ad": "Al-Muqsit",
+   "anlam": "The Equitable, who upholds justice in every matter and fulfills what is due.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-87": {
+   "ad": "Al-Jami'",
+   "anlam": "The Gatherer, who brings together whatever He wills, whenever and wherever He wills.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-88": {
+   "ad": "Al-Ghani",
+   "anlam": "The Self-Sufficient, wealthy and in need of nothing and no one.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-89": {
+   "ad": "Al-Mughni",
+   "anlam": "The Enricher, who makes whichever of His servants He wills wealthy.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-90": {
+   "ad": "Al-Mani'",
+   "anlam": "The Preventer, who prevents whatever He does not will from occurring.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-91": {
+   "ad": "Ad-Darr",
+   "anlam": "The Distresser, who, by His wisdom, creates the causes of harm.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-92": {
+   "ad": "An-Nafi'",
+   "anlam": "The Benefiter, who creates the causes and means of benefit.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-93": {
+   "ad": "An-Nur",
+   "anlam": "The Light, who illuminates the heavens, the earth, and the hearts.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-94": {
+   "ad": "Al-Hadi",
+   "anlam": "The Guide, who grants guidance to His servants and shows them the right path.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-95": {
+   "ad": "Al-Badi'",
+   "anlam": "The Incomparable Originator, who creates without equal, likeness, or precedent.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-96": {
+   "ad": "Al-Baqi",
+   "anlam": "The Everlasting, whose existence has no end, existing forever.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-97": {
+   "ad": "Al-Warith",
+   "anlam": "The Inheritor, the true owner and final heir of all creation.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-98": {
+   "ad": "Ar-Rashid",
+   "anlam": "The Guide to the Right Path, who conducts all affairs in perfect order and wisdom.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  },
+  "esma-99": {
+   "ad": "As-Sabur",
+   "anlam": "The Most Patient, who does not hasten to punish His servants, most forbearing.",
+   "kaynak": "Asma ul Husna (The 99 Beautiful Names of Allah)."
+  }
+ }
+}

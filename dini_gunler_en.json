@@ -1,0 +1,230 @@
+{
+ "liste": {
+  "mirac": {
+   "ad": "Laylat al-Mi'raj (The Night of the Ascension)",
+   "hicri": "27 Rajab 1447"
+  },
+  "berat": {
+   "ad": "Laylat al-Bara'ah (The Night of Berat)",
+   "hicri": "15 Sha'ban 1447"
+  },
+  "ramazan_baslangic": {
+   "ad": "The Beginning of Ramadan",
+   "hicri": "1 Ramadan 1447"
+  },
+  "kadir": {
+   "ad": "Laylat al-Qadr (The Night of Power)",
+   "hicri": "26-27 Ramadan 1447"
+  },
+  "ramazan_bayrami": {
+   "ad": "Eid al-Fitr",
+   "hicri": "1-3 Shawwal 1447"
+  },
+  "kurban_bayrami": {
+   "ad": "Eid al-Adha",
+   "hicri": "10-13 Dhu al-Hijjah 1447"
+  },
+  "hicri_yilbasi": {
+   "ad": "Islamic (Hijri) New Year",
+   "hicri": "1 Muharram 1448"
+  },
+  "asure": {
+   "ad": "The Day of Ashura",
+   "hicri": "10 Muharram 1448"
+  },
+  "mevlid": {
+   "ad": "Mawlid an-Nabi (The Prophet's Birthday)",
+   "hicri": "12 Rabi al-Awwal 1448"
+  },
+  "regaib": {
+   "ad": "Laylat al-Raghaib (The Night of Ragha'ib)",
+   "hicri": "1 Rajab 1448"
+  }
+ },
+ "icerik": {
+  "mirac": {
+   "nedir": "The blessed night on which the Prophet (peace be upon him) was taken from Makkah to Jerusalem (the Isra), and from there ascended through the heavens (the Mi'raj) into the presence of Allah. It is the 27th night of the month of Rajab.",
+   "onemi": "The five daily prayers were made obligatory on this night. The importance of prayer — regarded as the believer's own ascension — comes especially to the fore on this night.",
+   "ibadetler": [
+    "The Mi'raj night prayer (12 rak'ahs of voluntary prayer, performed in pairs with a salam after each two)",
+    "Making up missed prayers (qada)",
+    "Recitation of the Qur'an (Surat al-Isra and Surat an-Najm)",
+    "Sending blessings upon the Prophet (salawat)",
+    "Repentance and seeking forgiveness (tawbah and istighfar)",
+    "Giving charity (sadaqah)"
+   ],
+   "dualar": [
+    "The supplication of repentance",
+    "Salat al-Munjiyah",
+    "The tasbih: \"Subhanallahi wal-hamdu lillahi wa la ilaha illallahu wallahu akbar\""
+   ],
+   "kaynaklar": [
+    "Turkey's Presidency of Religious Affairs (Diyanet) — Religious Holidays and Kandil Calendar",
+    "Basic Islamic catechism (ilmihal) sources"
+   ]
+  },
+  "berat": {
+   "nedir": "The 15th night of the month of Sha'ban; the night of \"bara'ah\" (acquittal/salvation), believed to be when servants' provision, lifespan, and deeds for the coming year are re-decreed.",
+   "onemi": "It is regarded as a night for being cleansed of sins and for seeking pardon and forgiveness.",
+   "ibadetler": [
+    "The Berat night prayer (voluntary)",
+    "Fasting during the day",
+    "Recitation of Surat Ya-Sin and the Qur'an",
+    "Making up missed prayers (qada)",
+    "Giving charity (sadaqah)",
+    "Visiting relatives and reconciling with those one is estranged from"
+   ],
+   "dualar": [
+    "Supplications of repentance and seeking forgiveness",
+    "Surat Ya-Sin",
+    "\"Allahumma innaka 'afuwwun tuhibbul-'afwa fa'fu 'anni\" (O Allah, You are Pardoning and love to pardon, so pardon me)"
+   ],
+   "kaynaklar": [
+    "Turkey's Presidency of Religious Affairs (Diyanet) — Religious Holidays and Kandil Calendar",
+    "Basic Islamic catechism (ilmihal) sources"
+   ]
+  },
+  "ramazan_baslangic": {
+   "nedir": "The blessed month in which the revelation of the Qur'an began and in which fasting was made obligatory.",
+   "onemi": "It is known as the sovereign of the eleven months; it is regarded as the month of mercy, forgiveness, and liberation from the Fire.",
+   "ibadetler": [
+    "Fasting",
+    "The Tarawih prayer",
+    "Taking suhur and breaking the fast (iftar) at their proper times",
+    "Completing a full recitation (khatm) of the Qur'an",
+    "Preparing one's zakat and fitrah",
+    "Intending i'tikaf (spiritual retreat)"
+   ],
+   "dualar": [
+    "The suhur supplication",
+    "The iftar supplication (\"Allahumma laka sumtu...\" — O Allah, I have fasted for You...)",
+    "Supplications after Tarawih"
+   ],
+   "kaynaklar": [
+    "Turkey's Presidency of Religious Affairs (Diyanet) — Religious Holidays and Kandil Calendar"
+   ]
+  },
+  "kadir": {
+   "nedir": "The night on which the revelation of the Qur'an began, described in Surat al-Qadr as \"better than a thousand months.\" It is held to be the 27th night of Ramadan.",
+   "onemi": "Worship performed on this night is believed to be multiplied many times over; it is the most virtuous night of Ramadan.",
+   "ibadetler": [
+    "Tarawih and voluntary prayers",
+    "Recitation of the Qur'an",
+    "I'tikaf (spiritual retreat)",
+    "Remembrance (dhikr) and repentance/seeking forgiveness",
+    "Supplication",
+    "Giving charity (sadaqah)"
+   ],
+   "dualar": [
+    "\"Allahumma innaka 'afuwwun tuhibbul-'afwa fa'fu 'anni\" (narrated from A'ishah)",
+    "Recitation of Surat al-Qadr"
+   ],
+   "kaynaklar": [
+    "Turkey's Presidency of Religious Affairs (Diyanet) — Religious Holidays and Kandil Calendar",
+    "Surat al-Qadr"
+   ]
+  },
+  "ramazan_bayrami": {
+   "nedir": "One of the two festivals of Islam, celebrated after a month of fasting and spanning the first three days of the month of Shawwal.",
+   "onemi": "The fast is completed with the giving of fitrah; it is a festival in which social solidarity and brotherhood are strengthened.",
+   "ibadetler": [
+    "The Eid prayer",
+    "Giving fitrah (recommended to be given before the Eid prayer)",
+    "Visiting relatives and elders",
+    "Reconciling with those one is estranged from"
+   ],
+   "dualar": [
+    "The Eid takbirs",
+    "The supplications of the Eid prayer"
+   ],
+   "kaynaklar": [
+    "Turkey's Presidency of Religious Affairs (Diyanet) — Religious Holidays and Kandil Calendar"
+   ]
+  },
+  "kurban_bayrami": {
+   "nedir": "The greatest festival of Islam (Eid al-Adha), spanning the 10th-13th days of the month of Dhu al-Hijjah, during which the sacrifice is performed.",
+   "onemi": "It commemorates the submission of the Prophet Ibrahim (peace be upon him); through the act of sacrifice, sharing and giving come to the fore.",
+   "ibadetler": [
+    "The Eid prayer",
+    "Performing the sacrifice (obligatory [wajib] for those who are able)",
+    "Sharing the meat of the sacrifice",
+    "The Tashriq takbirs (recited after every obligatory prayer throughout the 4 days of the festival)"
+   ],
+   "dualar": [
+    "The Eid takbirs",
+    "The sacrifice supplication (\"Bismillahi Allahu Akbar\")"
+   ],
+   "kaynaklar": [
+    "Turkey's Presidency of Religious Affairs (Diyanet) — Religious Holidays and Kandil Calendar"
+   ]
+  },
+  "hicri_yilbasi": {
+   "nedir": "The first day of the Hijri calendar, based on the Prophet's migration (hijrah) from Makkah to Madinah; it is the 1st day of the month of Muharram.",
+   "onemi": "It is regarded as an occasion for self-reflection and for making a new beginning.",
+   "ibadetler": [
+    "Voluntary prayer",
+    "Fasting during the month of Muharram",
+    "Repentance and seeking forgiveness"
+   ],
+   "dualar": [
+    "New year / hijrah supplications",
+    "The supplication of repentance"
+   ],
+   "kaynaklar": [
+    "Turkey's Presidency of Religious Affairs (Diyanet) — Religious Holidays and Kandil Calendar"
+   ]
+  },
+  "asure": {
+   "nedir": "The 10th day of the month of Muharram; a blessed day believed to mark the deliverance of many prophets, above all the salvation of the Prophet Musa (Moses, peace be upon him) from Pharaoh.",
+   "onemi": "The Prophet fasted on this day and recommended that it be observed with fasting.",
+   "ibadetler": [
+    "Fasting (on the 9th-10th or 10th-11th of Muharram)",
+    "Preparing and sharing ashura (a traditional sweet pudding)",
+    "Giving charity (sadaqah)",
+    "Visiting relatives"
+   ],
+   "dualar": [
+    "Repentance and seeking forgiveness",
+    "The remembrance: \"Hasbunallahu wa ni'mal-wakil\" (Allah is sufficient for us, and He is the best disposer of affairs)"
+   ],
+   "kaynaklar": [
+    "Turkey's Presidency of Religious Affairs (Diyanet) — Religious Holidays and Kandil Calendar"
+   ]
+  },
+  "mevlid": {
+   "nedir": "The anniversary of the birth of the Prophet (peace be upon him); it is the 12th night of the month of Rabi al-Awwal.",
+   "onemi": "A night on which the life, character, and example of our Prophet are commemorated.",
+   "ibadetler": [
+    "The Mawlid night prayer (voluntary)",
+    "Listening to or reciting the Mawlid (a devotional poem on the Prophet's birth)",
+    "Sending blessings upon the Prophet (salawat)",
+    "Giving charity (sadaqah)",
+    "Recitation of the Qur'an"
+   ],
+   "dualar": [
+    "Salawat (blessings upon the Prophet), such as Salat al-Munjiyah and Salat an-Nariyah",
+    "The supplication of repentance"
+   ],
+   "kaynaklar": [
+    "Turkey's Presidency of Religious Affairs (Diyanet) — Religious Holidays and Kandil Calendar"
+   ]
+  },
+  "regaib": {
+   "nedir": "The first Friday night of the month of Rajab; it is the first kandil (holy night) of the \"Three Months\" period (Rajab, Sha'ban, and Ramadan).",
+   "onemi": "It marks the entry into the spiritual atmosphere of the Three Months, a period believed to bring an increase in mercy and blessing.",
+   "ibadetler": [
+    "The Ragha'ib night prayer (12 rak'ahs of voluntary prayer)",
+    "Fasting during the month of Rajab",
+    "Repentance and seeking forgiveness",
+    "Making up missed prayers (qada)"
+   ],
+   "dualar": [
+    "Supplications of repentance",
+    "The remembrance: \"Astaghfirullah\" (I seek Allah's forgiveness)"
+   ],
+   "kaynaklar": [
+    "Turkey's Presidency of Religious Affairs (Diyanet) — Religious Holidays and Kandil Calendar"
+   ]
+  }
+ }
+}

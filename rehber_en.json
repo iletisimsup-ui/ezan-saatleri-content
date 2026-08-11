@@ -1,0 +1,1348 @@
+{
+ "kategoriler": {
+  "bes": {
+   "ad": "THE FIVE DAILY PRAYERS",
+   "alt": "Obligatory prayers — 5 times a day"
+  },
+  "cuma": {
+   "ad": "FRIDAY PRAYER (JUMU'AH)",
+   "alt": "On Fridays — 10 Rak'ahs (4 Sunnah + 2 Fard + 4 Sunnah)"
+  },
+  "cenaze": {
+   "ad": "FUNERAL PRAYER (JANAZAH)",
+   "alt": "Communal Obligation (Fard al-Kifayah) — 4 Takbirs"
+  },
+  "vitir": {
+   "ad": "WITR PRAYER",
+   "alt": "After Isha — 3 Rak'ahs, Obligatory (Wajib)"
+  },
+  "bayram": {
+   "ad": "EID PRAYERS",
+   "alt": "Eid al-Fitr and Eid al-Adha"
+  },
+  "teravih": {
+   "ad": "TARAWIH PRAYER",
+   "alt": "Specific to Ramadan — 20 Rak'ahs"
+  },
+  "teheccud": {
+   "ad": "TAHAJJUD PRAYER",
+   "alt": "Night prayer — At least 2 Rak'ahs"
+  },
+  "duha": {
+   "ad": "DUHA (FORENOON) PRAYER",
+   "alt": "After the sun has risen"
+  },
+  "evvabin": {
+   "ad": "AWWABIN PRAYER",
+   "alt": "After the Maghrib prayer — 6 Rak'ahs"
+  },
+  "hacet": {
+   "ad": "PRAYER OF NEED AND GUIDANCE",
+   "alt": "Prayers for need and decision-making"
+  }
+ },
+ "namazlar": {
+  "bes.sabah": {
+   "ad": "MORNING PRAYER (FAJR)",
+   "rekaat": "2 Rak'ahs, Obligatory (Fard)",
+   "sure": "Fajr time (from dawn until sunrise)",
+   "ozet": "Performed from the break of dawn until sunrise. It consists of 2 obligatory (fard) rak'ahs; its sunnah is prayed before the fard."
+  },
+  "bes.ogle": {
+   "ad": "NOON PRAYER (DHUHR)",
+   "rekaat": "4 Rak'ahs, Obligatory (Fard)",
+   "sure": "After the sun passes its zenith",
+   "ozet": "It consists of a 4-rak'ah initial sunnah, 4 rak'ahs of the obligatory (fard) prayer, and a 2-rak'ah final sunnah. The obligatory prayer itself is described step by step below."
+  },
+  "bes.ikindi": {
+   "ad": "AFTERNOON PRAYER (ASR)",
+   "rekaat": "4 Rak'ahs, Obligatory (Fard)",
+   "sure": "In the afternoon, once the length of a shadow has increased somewhat",
+   "ozet": "It consists of a 4-rak'ah sunnah and 4 rak'ahs of the obligatory (fard) prayer. The obligatory prayer is performed in exactly the same way as the Dhuhr prayer: the obligatory prayer of Asr has the same structure as Dhuhr: 4 rak'ahs, with al-Fatiha + a surah in the first two rak'ahs, and only al-Fatiha in the last two rak'ahs."
+  },
+  "bes.aksam": {
+   "ad": "SUNSET PRAYER (MAGHRIB)",
+   "rekaat": "3 Rak'ahs, Obligatory (Fard)",
+   "sure": "Immediately after sunset",
+   "ozet": "It consists of 3 rak'ahs of the obligatory (fard) prayer followed by a 2-rak'ah sunnah. Al-Fatiha + a surah is recited in the first two rak'ahs, and only al-Fatiha in the third rak'ah."
+  },
+  "bes.yatsi": {
+   "ad": "NIGHT PRAYER (ISHA)",
+   "rekaat": "4 Rak'ahs, Obligatory (Fard)",
+   "sure": "After the evening twilight (red glow) has disappeared",
+   "ozet": "It consists of a 4-rak'ah initial sunnah, 4 rak'ahs of the obligatory (fard) prayer, a 2-rak'ah final sunnah, and afterward the obligatory (wajib) 3-rak'ah Witr prayer. The obligatory prayer is performed in the same way as Dhuhr."
+  },
+  "cuma.cuma": {
+   "ad": "FRIDAY PRAYER (JUMU'AH)",
+   "rekaat": "4 Initial Sunnah + 2 Fard + 4 Final Sunnah",
+   "sure": "On Friday, at the time of Dhuhr, 10 rak'ahs in total",
+   "ozet": "The Friday prayer is 10 rak'ahs in total: a 4-rak'ah initial sunnah, the khutbah, 2 rak'ahs of the obligatory (fard) prayer (which must be performed in congregation, not individually), and a 4-rak'ah final sunnah. The khutbah is part of the prayer and must be listened to."
+  },
+  "cenaze.cenaze": {
+   "ad": "FUNERAL PRAYER (JANAZAH)",
+   "rekaat": "4 Takbirs (Without Ruku or Prostration)",
+   "sure": "When the deceased is present, in congregation",
+   "ozet": "It is a communal obligation (fard al-kifayah): once a group performs it, the obligation is lifted from the rest. There is no ruku or prostration — it is performed entirely standing, with 4 takbirs."
+  },
+  "vitir.vitir": {
+   "ad": "WITR PRAYER",
+   "rekaat": "3 Rak'ahs, Obligatory (Wajib)",
+   "sure": "After the Isha prayer, before sleeping",
+   "ozet": "It is a 3-rak'ah wajib prayer performed after Isha. Outside of Ramadan it is prayed individually; only during Ramadan may it also be prayed in congregation immediately after Tarawih. Reciting the Qunut supplication in the third rak'ah is specific to this prayer."
+  },
+  "bayram.bayram": {
+   "ad": "EID PRAYER",
+   "rekaat": "2 Rak'ahs — With 6 Additional Takbirs",
+   "sure": "On the morning of Eid, once the sun has risen the height of a spear",
+   "ozet": "It is a wajib prayer performed in congregation on Eid al-Fitr and Eid al-Adha. Taking 3 additional takbirs in each rak'ah is specific to this prayer."
+  },
+  "teravih.teravih": {
+   "ad": "TARAWIH PRAYER",
+   "rekaat": "20 Rak'ahs, Confirmed Sunnah (Sunnah Mu'akkadah)",
+   "sure": "After the Isha prayer, only during Ramadan",
+   "ozet": "It is performed in sets of 2 rak'ahs, repeated 10 times. It is a strongly confirmed sunnah specific to the month of Ramadan."
+  },
+  "teheccud.teheccud": {
+   "ad": "TAHAJJUD PRAYER",
+   "rekaat": "2-12 Rak'ahs, Supererogatory (Nafl)",
+   "sure": "The last third of the night, after sleeping",
+   "ozet": "It is known as the most virtuous supererogatory prayer after the obligatory prayers. It is performed in sets of 2 rak'ahs, for as many rak'ahs as desired."
+  },
+  "duha.duha": {
+   "ad": "DUHA (FORENOON) PRAYER",
+   "rekaat": "2-12 Rak'ahs, Supererogatory (Nafl)",
+   "sure": "From when the sun has risen until midday",
+   "ozet": "It is a supererogatory prayer performed some time after sunrise, reported to be a substitute for charity (sadaqah) and a source of blessing."
+  },
+  "evvabin.evvabin": {
+   "ad": "AWWABIN PRAYER",
+   "rekaat": "6 Rak'ahs, Supererogatory (Nafl)",
+   "sure": "Immediately after the sunnah of Maghrib",
+   "ozet": "It is a 6-rak'ah supererogatory prayer performed after the 2-rak'ah sunnah of the Maghrib prayer."
+  },
+  "hacet.hacet": {
+   "ad": "PRAYER OF NEED (SALAT AL-HAJAH)",
+   "rekaat": "2-12 Rak'ahs, Supererogatory (Nafl)",
+   "sure": "At any time, outside the disliked (makruh) times",
+   "ozet": "It is a supererogatory prayer performed to turn to Allah for a need or difficulty."
+  },
+  "hacet.istihare": {
+   "ad": "PRAYER OF GUIDANCE (SALAT AL-ISTIKHARA)",
+   "rekaat": "2 Rak'ahs, Supererogatory (Nafl)",
+   "sure": "Before making a decision, preferably at night",
+   "ozet": "It is a 2-rak'ah prayer performed to ask Allah for what is best before making an important decision."
+  }
+ },
+ "adimlar": {
+  "bes.sabah.1": {
+   "ad": "INTENTION (NIYYAH)",
+   "acik": "Stand facing the Qibla. Make the intention in your heart: \"O Lord, I intend to perform the obligatory prayer of this prayer for Your pleasure.\" Saying the intention aloud is not required — it is sufficient for it to be present in the heart.",
+   "arapca": ""
+  },
+  "bes.sabah.2": {
+   "ad": "STANDING (QIYAM)",
+   "acik": "Let the arms hang at the sides, stand with the feet slightly apart, and fix the gaze on the spot where you will prostrate (about one meter ahead). Every rak'ah of the prayer begins with this calm standing position.",
+   "arapca": ""
+  },
+  "bes.sabah.3": {
+   "ad": "OPENING TAKBIR",
+   "acik": "Slowly raise the hands to ear level, palms facing the Qibla, and say \"Allahu Akbar.\" Then lower the hands and fold them with the right hand over the left — below the navel for men, over the chest for women.",
+   "arapca": "اللَّهُ أَكْبَرُ"
+  },
+  "bes.sabah.4": {
+   "ad": "THANA (SUBHANAKA)",
+   "acik": "With the hands still folded, recite the Thana silently. This supplication is recited ONLY in the first rak'ah of the prayer, immediately after the opening takbir — it is not repeated in the second or later rak'ahs.",
+   "arapca": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلَا إِلَهَ غَيْرُكَ"
+  },
+  "bes.sabah.5": {
+   "ad": "SEEKING REFUGE, THE BASMALA, AND AL-FATIHA",
+   "acik": "Say \"A'udhu billahi minash-shaytanir-rajim, Bismillahir-Rahmanir-Rahim,\" then recite Surat al-Fatiha from beginning to end. Al-Fatiha must be recited in every rak'ah of the prayer.",
+   "arapca": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ"
+  },
+  "bes.sabah.6": {
+   "ad": "AN ADDITIONAL SURAH",
+   "acik": "After al-Fatiha, recite a short surah or a few more verses from the Qur'an — this addition is called the zamm-i surah. For beginners, short surahs such as al-Kawthar, al-Ikhlas, al-Falaq, or an-Nas are recommended.",
+   "arapca": ""
+  },
+  "bes.sabah.7": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.sabah.8": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.sabah.9": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.sabah.10": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.sabah.11": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.sabah.12": {
+   "ad": "RISING FOR THE SECOND RAK'AH",
+   "acik": "Rise directly from prostration to standing while saying \"Allahu Akbar,\" without sitting in between. Fold the hands again. THE THANA AND THE SEEKING OF REFUGE ARE NOT REPEATED IN THE SECOND RAK'AH — simply begin with the Basmala and al-Fatiha. This is the most important difference between the first and second rak'ah.",
+   "arapca": ""
+  },
+  "bes.sabah.13": {
+   "ad": "AL-FATIHA AND A SURAH (2ND RAK'AH)",
+   "acik": "Recite the Basmala and Surat al-Fatiha, then add a short surah again. It is preferable to recite a different surah than the one read in the first rak'ah.",
+   "arapca": ""
+  },
+  "bes.sabah.14": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.sabah.15": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.sabah.16": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.sabah.17": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.sabah.18": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.sabah.19": {
+   "ad": "THE FINAL SITTING (TASHAHHUD)",
+   "acik": "Sit after the second prostration of the final rak'ah. Recite the Tashahhud from beginning to end. During the phrase \"Ash-hadu an la ilaha illallah,\" raise the right index finger and then lower it. This sitting is one of the most important parts of the prayer and must not be rushed.",
+   "arapca": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ"
+  },
+  "bes.sabah.20": {
+   "ad": "THE SALLI AND BARIK SUPPLICATIONS",
+   "acik": "After the Tashahhud, recite the Allahumma Salli supplication, followed by the Allahumma Barik supplication. A short additional supplication such as Rabbana atina may optionally be added.",
+   "arapca": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ / اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ"
+  },
+  "bes.sabah.21": {
+   "ad": "THE CLOSING SALUTATIONS (SALAM)",
+   "acik": "Turn the face to the right first, saying \"As-salamu alaykum wa rahmatullah,\" then turn the face to the left and repeat the same phrase. The prayer ends as the salam is given to the left.",
+   "arapca": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ"
+  },
+  "bes.ogle.1": {
+   "ad": "INTENTION (NIYYAH)",
+   "acik": "Stand facing the Qibla. Make the intention in your heart: \"O Lord, I intend to perform the obligatory prayer of this prayer for Your pleasure.\" Saying the intention aloud is not required — it is sufficient for it to be present in the heart.",
+   "arapca": ""
+  },
+  "bes.ogle.2": {
+   "ad": "STANDING (QIYAM)",
+   "acik": "Let the arms hang at the sides, stand with the feet slightly apart, and fix the gaze on the spot where you will prostrate (about one meter ahead). Every rak'ah of the prayer begins with this calm standing position.",
+   "arapca": ""
+  },
+  "bes.ogle.3": {
+   "ad": "OPENING TAKBIR",
+   "acik": "Slowly raise the hands to ear level, palms facing the Qibla, and say \"Allahu Akbar.\" Then lower the hands and fold them with the right hand over the left — below the navel for men, over the chest for women.",
+   "arapca": "اللَّهُ أَكْبَرُ"
+  },
+  "bes.ogle.4": {
+   "ad": "THANA (SUBHANAKA)",
+   "acik": "With the hands still folded, recite the Thana silently. This supplication is recited ONLY in the first rak'ah of the prayer, immediately after the opening takbir — it is not repeated in the second or later rak'ahs.",
+   "arapca": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلَا إِلَهَ غَيْرُكَ"
+  },
+  "bes.ogle.5": {
+   "ad": "SEEKING REFUGE, THE BASMALA, AND AL-FATIHA",
+   "acik": "Say \"A'udhu billahi minash-shaytanir-rajim, Bismillahir-Rahmanir-Rahim,\" then recite Surat al-Fatiha from beginning to end. Al-Fatiha must be recited in every rak'ah of the prayer.",
+   "arapca": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ"
+  },
+  "bes.ogle.6": {
+   "ad": "AN ADDITIONAL SURAH",
+   "acik": "After al-Fatiha, recite a short surah or a few more verses from the Qur'an — this addition is called the zamm-i surah. For beginners, short surahs such as al-Kawthar, al-Ikhlas, al-Falaq, or an-Nas are recommended.",
+   "arapca": ""
+  },
+  "bes.ogle.7": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.ogle.8": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.ogle.9": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ogle.10": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.ogle.11": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ogle.12": {
+   "ad": "RISING FOR THE SECOND RAK'AH",
+   "acik": "Rise directly from prostration while saying \"Allahu Akbar.\" The Thana and the seeking of refuge are not repeated — simply recite the Basmala, al-Fatiha, and a surah.",
+   "arapca": ""
+  },
+  "bes.ogle.13": {
+   "ad": "AL-FATIHA AND A SURAH (2ND RAK'AH)",
+   "acik": "Recite the Basmala and al-Fatiha, then add a short surah.",
+   "arapca": ""
+  },
+  "bes.ogle.14": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.ogle.15": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.ogle.16": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ogle.17": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.ogle.18": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ogle.19": {
+   "ad": "THE MIDDLE SITTING (TASHAHHUD)",
+   "acik": "Sit after the second prostration, before standing up. Only the Tashahhud is recited; the Salli-Barik supplications and the salam are NOT recited in this sitting, because the prayer is not yet complete. During the phrase \"Ash-hadu an la ilaha illallah,\" raise the right index finger and then lower it.",
+   "arapca": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ"
+  },
+  "bes.ogle.20": {
+   "ad": "RISING FOR THE THIRD RAK'AH",
+   "acik": "Stand up while saying \"Allahu Akbar\" and fold the hands again. There is an IMPORTANT DIFFERENCE in the third and fourth rak'ahs: only al-Fatiha is recited, no additional surah is added.",
+   "arapca": ""
+  },
+  "bes.ogle.21": {
+   "ad": "AL-FATIHA (3RD RAK'AH, NO SURAH)",
+   "acik": "Recite only al-Fatiha with the Basmala. Reciting an additional surah in the third and fourth rak'ahs is not obligatory (wajib) — it is optional, and it is also permissible not to recite one.",
+   "arapca": ""
+  },
+  "bes.ogle.22": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.ogle.23": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.ogle.24": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ogle.25": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.ogle.26": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ogle.27": {
+   "ad": "RISING FOR THE FOURTH RAK'AH",
+   "acik": "Rise from prostration while saying \"Allahu Akbar.\" This is the final rak'ah of the prayer.",
+   "arapca": ""
+  },
+  "bes.ogle.28": {
+   "ad": "AL-FATIHA (4TH RAK'AH, NO SURAH)",
+   "acik": "Recite only al-Fatiha with the Basmala.",
+   "arapca": ""
+  },
+  "bes.ogle.29": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.ogle.30": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.ogle.31": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ogle.32": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.ogle.33": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ogle.34": {
+   "ad": "THE FINAL SITTING (TASHAHHUD)",
+   "acik": "Sit after the second prostration of the final rak'ah. Recite the Tashahhud from beginning to end. During the phrase \"Ash-hadu an la ilaha illallah,\" raise the right index finger and then lower it. This sitting is one of the most important parts of the prayer and must not be rushed.",
+   "arapca": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ"
+  },
+  "bes.ogle.35": {
+   "ad": "THE SALLI AND BARIK SUPPLICATIONS",
+   "acik": "After the Tashahhud, recite the Allahumma Salli supplication, followed by the Allahumma Barik supplication. A short additional supplication such as Rabbana atina may optionally be added.",
+   "arapca": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ / اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ"
+  },
+  "bes.ogle.36": {
+   "ad": "THE CLOSING SALUTATIONS (SALAM)",
+   "acik": "Turn the face to the right first, saying \"As-salamu alaykum wa rahmatullah,\" then turn the face to the left and repeat the same phrase. The prayer ends as the salam is given to the left.",
+   "arapca": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ"
+  },
+  "bes.ikindi.1": {
+   "ad": "INTENTION (NIYYAH)",
+   "acik": "Stand facing the Qibla. Make the intention in your heart: \"O Lord, I intend to perform the obligatory prayer of this prayer for Your pleasure.\" Saying the intention aloud is not required — it is sufficient for it to be present in the heart.",
+   "arapca": ""
+  },
+  "bes.ikindi.2": {
+   "ad": "STANDING (QIYAM)",
+   "acik": "Let the arms hang at the sides, stand with the feet slightly apart, and fix the gaze on the spot where you will prostrate (about one meter ahead). Every rak'ah of the prayer begins with this calm standing position.",
+   "arapca": ""
+  },
+  "bes.ikindi.3": {
+   "ad": "OPENING TAKBIR",
+   "acik": "Slowly raise the hands to ear level, palms facing the Qibla, and say \"Allahu Akbar.\" Then lower the hands and fold them with the right hand over the left — below the navel for men, over the chest for women.",
+   "arapca": "اللَّهُ أَكْبَرُ"
+  },
+  "bes.ikindi.4": {
+   "ad": "THANA (SUBHANAKA)",
+   "acik": "With the hands still folded, recite the Thana silently. This supplication is recited ONLY in the first rak'ah of the prayer, immediately after the opening takbir — it is not repeated in the second or later rak'ahs.",
+   "arapca": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلَا إِلَهَ غَيْرُكَ"
+  },
+  "bes.ikindi.5": {
+   "ad": "SEEKING REFUGE, THE BASMALA, AND AL-FATIHA",
+   "acik": "Say \"A'udhu billahi minash-shaytanir-rajim, Bismillahir-Rahmanir-Rahim,\" then recite Surat al-Fatiha from beginning to end. Al-Fatiha must be recited in every rak'ah of the prayer.",
+   "arapca": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ"
+  },
+  "bes.ikindi.6": {
+   "ad": "AN ADDITIONAL SURAH",
+   "acik": "After al-Fatiha, recite a short surah or a few more verses from the Qur'an — this addition is called the zamm-i surah. For beginners, short surahs such as al-Kawthar, al-Ikhlas, al-Falaq, or an-Nas are recommended.",
+   "arapca": ""
+  },
+  "bes.ikindi.7": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.ikindi.8": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.ikindi.9": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ikindi.10": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.ikindi.11": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ikindi.12": {
+   "ad": "RISING FOR THE SECOND RAK'AH",
+   "acik": "Rise directly from prostration while saying \"Allahu Akbar.\" The Thana and the seeking of refuge are not repeated — simply recite the Basmala, al-Fatiha, and a surah.",
+   "arapca": ""
+  },
+  "bes.ikindi.13": {
+   "ad": "AL-FATIHA AND A SURAH (2ND RAK'AH)",
+   "acik": "Recite the Basmala and al-Fatiha, then add a short surah.",
+   "arapca": ""
+  },
+  "bes.ikindi.14": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.ikindi.15": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.ikindi.16": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ikindi.17": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.ikindi.18": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ikindi.19": {
+   "ad": "THE MIDDLE SITTING (TASHAHHUD)",
+   "acik": "Sit after the second prostration, before standing up. Only the Tashahhud is recited; the Salli-Barik supplications and the salam are NOT recited in this sitting, because the prayer is not yet complete. During the phrase \"Ash-hadu an la ilaha illallah,\" raise the right index finger and then lower it.",
+   "arapca": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ"
+  },
+  "bes.ikindi.20": {
+   "ad": "RISING FOR THE THIRD RAK'AH",
+   "acik": "Stand up while saying \"Allahu Akbar\" and fold the hands again. There is an IMPORTANT DIFFERENCE in the third and fourth rak'ahs: only al-Fatiha is recited, no additional surah is added.",
+   "arapca": ""
+  },
+  "bes.ikindi.21": {
+   "ad": "AL-FATIHA (3RD RAK'AH, NO SURAH)",
+   "acik": "Recite only al-Fatiha with the Basmala. Reciting an additional surah in the third and fourth rak'ahs is not obligatory (wajib) — it is optional, and it is also permissible not to recite one.",
+   "arapca": ""
+  },
+  "bes.ikindi.22": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.ikindi.23": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.ikindi.24": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ikindi.25": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.ikindi.26": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ikindi.27": {
+   "ad": "RISING FOR THE FOURTH RAK'AH",
+   "acik": "Rise from prostration while saying \"Allahu Akbar.\" This is the final rak'ah of the prayer.",
+   "arapca": ""
+  },
+  "bes.ikindi.28": {
+   "ad": "AL-FATIHA (4TH RAK'AH, NO SURAH)",
+   "acik": "Recite only al-Fatiha with the Basmala.",
+   "arapca": ""
+  },
+  "bes.ikindi.29": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.ikindi.30": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.ikindi.31": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ikindi.32": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.ikindi.33": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.ikindi.34": {
+   "ad": "THE FINAL SITTING (TASHAHHUD)",
+   "acik": "Sit after the second prostration of the final rak'ah. Recite the Tashahhud from beginning to end. During the phrase \"Ash-hadu an la ilaha illallah,\" raise the right index finger and then lower it. This sitting is one of the most important parts of the prayer and must not be rushed.",
+   "arapca": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ"
+  },
+  "bes.ikindi.35": {
+   "ad": "THE SALLI AND BARIK SUPPLICATIONS",
+   "acik": "After the Tashahhud, recite the Allahumma Salli supplication, followed by the Allahumma Barik supplication. A short additional supplication such as Rabbana atina may optionally be added.",
+   "arapca": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ / اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ"
+  },
+  "bes.ikindi.36": {
+   "ad": "THE CLOSING SALUTATIONS (SALAM)",
+   "acik": "Turn the face to the right first, saying \"As-salamu alaykum wa rahmatullah,\" then turn the face to the left and repeat the same phrase. The prayer ends as the salam is given to the left.",
+   "arapca": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ"
+  },
+  "bes.aksam.1": {
+   "ad": "INTENTION (NIYYAH)",
+   "acik": "Stand facing the Qibla. Make the intention in your heart: \"O Lord, I intend to perform the obligatory prayer of this prayer for Your pleasure.\" Saying the intention aloud is not required — it is sufficient for it to be present in the heart.",
+   "arapca": ""
+  },
+  "bes.aksam.2": {
+   "ad": "STANDING (QIYAM)",
+   "acik": "Let the arms hang at the sides, stand with the feet slightly apart, and fix the gaze on the spot where you will prostrate (about one meter ahead). Every rak'ah of the prayer begins with this calm standing position.",
+   "arapca": ""
+  },
+  "bes.aksam.3": {
+   "ad": "OPENING TAKBIR",
+   "acik": "Slowly raise the hands to ear level, palms facing the Qibla, and say \"Allahu Akbar.\" Then lower the hands and fold them with the right hand over the left — below the navel for men, over the chest for women.",
+   "arapca": "اللَّهُ أَكْبَرُ"
+  },
+  "bes.aksam.4": {
+   "ad": "THANA (SUBHANAKA)",
+   "acik": "With the hands still folded, recite the Thana silently. This supplication is recited ONLY in the first rak'ah of the prayer, immediately after the opening takbir — it is not repeated in the second or later rak'ahs.",
+   "arapca": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلَا إِلَهَ غَيْرُكَ"
+  },
+  "bes.aksam.5": {
+   "ad": "SEEKING REFUGE, THE BASMALA, AND AL-FATIHA",
+   "acik": "Say \"A'udhu billahi minash-shaytanir-rajim, Bismillahir-Rahmanir-Rahim,\" then recite Surat al-Fatiha from beginning to end. Al-Fatiha must be recited in every rak'ah of the prayer.",
+   "arapca": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ"
+  },
+  "bes.aksam.6": {
+   "ad": "AN ADDITIONAL SURAH",
+   "acik": "After al-Fatiha, recite a short surah or a few more verses from the Qur'an — this addition is called the zamm-i surah. For beginners, short surahs such as al-Kawthar, al-Ikhlas, al-Falaq, or an-Nas are recommended.",
+   "arapca": ""
+  },
+  "bes.aksam.7": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.aksam.8": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.aksam.9": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.aksam.10": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.aksam.11": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.aksam.12": {
+   "ad": "RISING FOR THE SECOND RAK'AH",
+   "acik": "Rise directly from prostration while saying \"Allahu Akbar.\" The Thana and the seeking of refuge are not repeated — simply recite the Basmala, al-Fatiha, and a surah.",
+   "arapca": ""
+  },
+  "bes.aksam.13": {
+   "ad": "AL-FATIHA AND A SURAH (2ND RAK'AH)",
+   "acik": "Recite the Basmala and al-Fatiha, then add a short surah.",
+   "arapca": ""
+  },
+  "bes.aksam.14": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.aksam.15": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.aksam.16": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.aksam.17": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.aksam.18": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.aksam.19": {
+   "ad": "THE MIDDLE SITTING (TASHAHHUD)",
+   "acik": "Sit after the second prostration, before standing up. Only the Tashahhud is recited; the Salli-Barik supplications and the salam are NOT recited in this sitting, because the prayer is not yet complete. During the phrase \"Ash-hadu an la ilaha illallah,\" raise the right index finger and then lower it.",
+   "arapca": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ"
+  },
+  "bes.aksam.20": {
+   "ad": "RISING FOR THE THIRD RAK'AH",
+   "acik": "Stand up while saying \"Allahu Akbar.\" The obligatory (fard) prayer of Maghrib consists of 3 rak'ahs; this is the final rak'ah. In the third rak'ah, only al-Fatiha is recited, with no additional surah.",
+   "arapca": ""
+  },
+  "bes.aksam.21": {
+   "ad": "AL-FATIHA (3RD RAK'AH, NO SURAH)",
+   "acik": "Recite only al-Fatiha with the Basmala.",
+   "arapca": ""
+  },
+  "bes.aksam.22": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.aksam.23": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.aksam.24": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.aksam.25": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.aksam.26": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.aksam.27": {
+   "ad": "THE FINAL SITTING (TASHAHHUD)",
+   "acik": "Sit after the second prostration of the final rak'ah. Recite the Tashahhud from beginning to end. During the phrase \"Ash-hadu an la ilaha illallah,\" raise the right index finger and then lower it. This sitting is one of the most important parts of the prayer and must not be rushed.",
+   "arapca": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ"
+  },
+  "bes.aksam.28": {
+   "ad": "THE SALLI AND BARIK SUPPLICATIONS",
+   "acik": "After the Tashahhud, recite the Allahumma Salli supplication, followed by the Allahumma Barik supplication. A short additional supplication such as Rabbana atina may optionally be added.",
+   "arapca": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ / اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ"
+  },
+  "bes.aksam.29": {
+   "ad": "THE CLOSING SALUTATIONS (SALAM)",
+   "acik": "Turn the face to the right first, saying \"As-salamu alaykum wa rahmatullah,\" then turn the face to the left and repeat the same phrase. The prayer ends as the salam is given to the left.",
+   "arapca": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ"
+  },
+  "bes.yatsi.1": {
+   "ad": "INTENTION (NIYYAH)",
+   "acik": "Stand facing the Qibla. Make the intention in your heart: \"O Lord, I intend to perform the obligatory prayer of this prayer for Your pleasure.\" Saying the intention aloud is not required — it is sufficient for it to be present in the heart.",
+   "arapca": ""
+  },
+  "bes.yatsi.2": {
+   "ad": "STANDING (QIYAM)",
+   "acik": "Let the arms hang at the sides, stand with the feet slightly apart, and fix the gaze on the spot where you will prostrate (about one meter ahead). Every rak'ah of the prayer begins with this calm standing position.",
+   "arapca": ""
+  },
+  "bes.yatsi.3": {
+   "ad": "OPENING TAKBIR",
+   "acik": "Slowly raise the hands to ear level, palms facing the Qibla, and say \"Allahu Akbar.\" Then lower the hands and fold them with the right hand over the left — below the navel for men, over the chest for women.",
+   "arapca": "اللَّهُ أَكْبَرُ"
+  },
+  "bes.yatsi.4": {
+   "ad": "THANA (SUBHANAKA)",
+   "acik": "With the hands still folded, recite the Thana silently. This supplication is recited ONLY in the first rak'ah of the prayer, immediately after the opening takbir — it is not repeated in the second or later rak'ahs.",
+   "arapca": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلَا إِلَهَ غَيْرُكَ"
+  },
+  "bes.yatsi.5": {
+   "ad": "SEEKING REFUGE, THE BASMALA, AND AL-FATIHA",
+   "acik": "Say \"A'udhu billahi minash-shaytanir-rajim, Bismillahir-Rahmanir-Rahim,\" then recite Surat al-Fatiha from beginning to end. Al-Fatiha must be recited in every rak'ah of the prayer.",
+   "arapca": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ"
+  },
+  "bes.yatsi.6": {
+   "ad": "AN ADDITIONAL SURAH",
+   "acik": "After al-Fatiha, recite a short surah or a few more verses from the Qur'an — this addition is called the zamm-i surah. For beginners, short surahs such as al-Kawthar, al-Ikhlas, al-Falaq, or an-Nas are recommended.",
+   "arapca": ""
+  },
+  "bes.yatsi.7": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.yatsi.8": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.yatsi.9": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.yatsi.10": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.yatsi.11": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.yatsi.12": {
+   "ad": "RISING FOR THE SECOND RAK'AH",
+   "acik": "Rise directly from prostration while saying \"Allahu Akbar.\" The Thana and the seeking of refuge are not repeated — simply recite the Basmala, al-Fatiha, and a surah.",
+   "arapca": ""
+  },
+  "bes.yatsi.13": {
+   "ad": "AL-FATIHA AND A SURAH (2ND RAK'AH)",
+   "acik": "Recite the Basmala and al-Fatiha, then add a short surah.",
+   "arapca": ""
+  },
+  "bes.yatsi.14": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.yatsi.15": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.yatsi.16": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.yatsi.17": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.yatsi.18": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.yatsi.19": {
+   "ad": "THE MIDDLE SITTING (TASHAHHUD)",
+   "acik": "Sit after the second prostration, before standing up. Only the Tashahhud is recited; the Salli-Barik supplications and the salam are NOT recited in this sitting, because the prayer is not yet complete. During the phrase \"Ash-hadu an la ilaha illallah,\" raise the right index finger and then lower it.",
+   "arapca": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ"
+  },
+  "bes.yatsi.20": {
+   "ad": "RISING FOR THE THIRD RAK'AH",
+   "acik": "Stand up while saying \"Allahu Akbar\" and fold the hands again. There is an IMPORTANT DIFFERENCE in the third and fourth rak'ahs: only al-Fatiha is recited, no additional surah is added.",
+   "arapca": ""
+  },
+  "bes.yatsi.21": {
+   "ad": "AL-FATIHA (3RD RAK'AH, NO SURAH)",
+   "acik": "Recite only al-Fatiha with the Basmala. Reciting an additional surah in the third and fourth rak'ahs is not obligatory (wajib) — it is optional, and it is also permissible not to recite one.",
+   "arapca": ""
+  },
+  "bes.yatsi.22": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.yatsi.23": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.yatsi.24": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.yatsi.25": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.yatsi.26": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.yatsi.27": {
+   "ad": "RISING FOR THE FOURTH RAK'AH",
+   "acik": "Rise from prostration while saying \"Allahu Akbar.\" This is the final rak'ah of the prayer.",
+   "arapca": ""
+  },
+  "bes.yatsi.28": {
+   "ad": "AL-FATIHA (4TH RAK'AH, NO SURAH)",
+   "acik": "Recite only al-Fatiha with the Basmala.",
+   "arapca": ""
+  },
+  "bes.yatsi.29": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bes.yatsi.30": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "bes.yatsi.31": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.yatsi.32": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "bes.yatsi.33": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "bes.yatsi.34": {
+   "ad": "THE FINAL SITTING (TASHAHHUD)",
+   "acik": "Sit after the second prostration of the final rak'ah. Recite the Tashahhud from beginning to end. During the phrase \"Ash-hadu an la ilaha illallah,\" raise the right index finger and then lower it. This sitting is one of the most important parts of the prayer and must not be rushed.",
+   "arapca": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ"
+  },
+  "bes.yatsi.35": {
+   "ad": "THE SALLI AND BARIK SUPPLICATIONS",
+   "acik": "After the Tashahhud, recite the Allahumma Salli supplication, followed by the Allahumma Barik supplication. A short additional supplication such as Rabbana atina may optionally be added.",
+   "arapca": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ / اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ"
+  },
+  "bes.yatsi.36": {
+   "ad": "THE CLOSING SALUTATIONS (SALAM)",
+   "acik": "Turn the face to the right first, saying \"As-salamu alaykum wa rahmatullah,\" then turn the face to the left and repeat the same phrase. The prayer ends as the salam is given to the left.",
+   "arapca": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ"
+  },
+  "cuma.cuma.1": {
+   "ad": "INITIAL SUNNAH (4 RAK'AHS)",
+   "acik": "Once the Dhuhr adhan is called, the 4-rak'ah initial sunnah of Jumu'ah is first performed individually. This sunnah is performed in the same way as the initial sunnah of Dhuhr (intention, opening takbir, Thana, al-Fatiha + surah, ruku, prostrations, only the Tashahhud in the middle sitting, the Tashahhud + Salli + Barik in the final sitting, salam).",
+   "arapca": ""
+  },
+  "cuma.cuma.2": {
+   "ad": "THE INNER ADHAN AND PREPARATION FOR THE KHUTBAH",
+   "acik": "After the initial sunnah is completed, the imam/khatib ascends the minbar and sits, and the mu'adhin calls the inner adhan. The imam/khatib then stands up and begins the khutbah (sermon).",
+   "arapca": ""
+  },
+  "cuma.cuma.3": {
+   "ad": "LISTENING TO THE KHUTBAH",
+   "acik": "The khutbah consists of two parts: in the first part, praise is given to Allah and blessings are sent upon our Prophet; in the second part, supplication is made. During this time, talking, using a phone, or being occupied with anything else is disliked (makruh) — it is listened to silently and attentively. The khutbah is part of the Friday prayer and is counted as equivalent to two rak'ahs of the obligatory prayer.",
+   "arapca": ""
+  },
+  "cuma.cuma.4": {
+   "ad": "INTENTION AND STANDING (OBLIGATORY PRAYER)",
+   "acik": "When the khutbah ends, the mu'adhin calls the iqamah. Make the intention \"to perform the obligatory prayer of Jumu'ah\" and follow the imam; let the arms hang at the sides and stand for the qiyam.",
+   "arapca": ""
+  },
+  "cuma.cuma.5": {
+   "ad": "OPENING TAKBIR",
+   "acik": "Raise the hands to ear level along with the imam while saying \"Allahu Akbar,\" then fold them. The imam recites the Thana aloud, followed by al-Fatiha and a surah; the congregation listens in silence.",
+   "arapca": "اللَّهُ أَكْبَرُ"
+  },
+  "cuma.cuma.6": {
+   "ad": "RUKU AND RISING (1ST RAK'AH)",
+   "acik": "Go into ruku along with the imam while saying \"Allahu Akbar,\" say \"Subhana Rabbiyal-Azim\" 3 times, then rise while saying \"Sami' Allahu liman hamidah — Rabbana lakal-hamd.\"",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "cuma.cuma.7": {
+   "ad": "PROSTRATIONS (1ST RAK'AH)",
+   "acik": "Perform the two prostrations along with the imam, sitting briefly between them; say \"Subhana Rabbiyal-A'la\" 3 times in each prostration.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "cuma.cuma.8": {
+   "ad": "RISING AND RECITATION FOR THE SECOND RAK'AH",
+   "acik": "Stand up along with the imam. The Thana is not repeated; the imam again recites al-Fatiha and a surah aloud, and the congregation listens.",
+   "arapca": ""
+  },
+  "cuma.cuma.9": {
+   "ad": "RUKU AND PROSTRATIONS (2ND RAK'AH)",
+   "acik": "Perform the ruku, the rising, and the two prostrations as in the first rak'ah.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "cuma.cuma.10": {
+   "ad": "THE FINAL SITTING (TASHAHHUD)",
+   "acik": "Sit after the second prostration. Recite the Tashahhud, then add the Allahumma Salli and Allahumma Barik supplications.",
+   "arapca": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ"
+  },
+  "cuma.cuma.11": {
+   "ad": "THE CLOSING SALUTATIONS (SALAM)",
+   "acik": "Give the salam to the right and then to the left along with the imam, completing the two obligatory rak'ahs of the Friday prayer.",
+   "arapca": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ"
+  },
+  "cuma.cuma.12": {
+   "ad": "FINAL SUNNAH (4 RAK'AHS)",
+   "acik": "After the obligatory prayer, a 4-rak'ah final sunnah is performed, like the final sunnah of Dhuhr. Intention: \"I intend to perform the final sunnah of the Friday prayer.\"",
+   "arapca": ""
+  },
+  "cenaze.cenaze.1": {
+   "ad": "FORMING THE ROWS",
+   "acik": "The congregation forms rows behind the imam, behind the deceased. The imam stands level with the chest of the deceased. There is NO ruku or prostration.",
+   "arapca": ""
+  },
+  "cenaze.cenaze.2": {
+   "ad": "INTENTION AND THE FIRST TAKBIR",
+   "acik": "Make the intention before folding the hands: \"I intend to perform this funeral prayer for the pleasure of Allah.\" Say \"Allahu Akbar\" along with the imam and fold the hands, then recite the Thana.",
+   "arapca": "اللَّهُ أَكْبَرُ"
+  },
+  "cenaze.cenaze.3": {
+   "ad": "THE SECOND TAKBIR AND SALLI-BARIK",
+   "acik": "Say \"Allahu Akbar\" without raising the hands, then recite the Allahumma Salli and Allahumma Barik supplications.",
+   "arapca": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ"
+  },
+  "cenaze.cenaze.4": {
+   "ad": "THE THIRD TAKBIR AND THE FUNERAL SUPPLICATION",
+   "acik": "Again say \"Allahu Akbar\" without raising the hands, then whoever knows the funeral supplication recites it: \"Allahumma-ghfir li hayyina wa mayyitina...\" Those who do not know the funeral supplication may recite Surat al-Fatiha or another supplication they know, with the intention of supplication.",
+   "arapca": "اللَّهُمَّ اغْفِرْ لِحَيِّنَا وَمَيِّتِنَا وَشَاهِدِنَا وَغَائِبِنَا"
+  },
+  "cenaze.cenaze.5": {
+   "ad": "THE FOURTH TAKBIR AND THE SALAM",
+   "acik": "Say \"Allahu Akbar\" one final time, pause briefly, then complete the prayer by giving the salam to the right and to the left.",
+   "arapca": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ"
+  },
+  "vitir.vitir.1": {
+   "ad": "INTENTION (NIYYAH)",
+   "acik": "Stand facing the Qibla. Make the intention in your heart: \"O Lord, I intend to perform the obligatory prayer of this prayer for Your pleasure.\" Saying the intention aloud is not required — it is sufficient for it to be present in the heart.",
+   "arapca": ""
+  },
+  "vitir.vitir.2": {
+   "ad": "STANDING (QIYAM)",
+   "acik": "Let the arms hang at the sides, stand with the feet slightly apart, and fix the gaze on the spot where you will prostrate (about one meter ahead). Every rak'ah of the prayer begins with this calm standing position.",
+   "arapca": ""
+  },
+  "vitir.vitir.3": {
+   "ad": "OPENING TAKBIR",
+   "acik": "Slowly raise the hands to ear level, palms facing the Qibla, and say \"Allahu Akbar.\" Then lower the hands and fold them with the right hand over the left — below the navel for men, over the chest for women.",
+   "arapca": "اللَّهُ أَكْبَرُ"
+  },
+  "vitir.vitir.4": {
+   "ad": "THANA (SUBHANAKA)",
+   "acik": "With the hands still folded, recite the Thana silently. This supplication is recited ONLY in the first rak'ah of the prayer, immediately after the opening takbir — it is not repeated in the second or later rak'ahs.",
+   "arapca": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ وَتَعَالَى جَدُّكَ وَلَا إِلَهَ غَيْرُكَ"
+  },
+  "vitir.vitir.5": {
+   "ad": "SEEKING REFUGE, THE BASMALA, AND AL-FATIHA",
+   "acik": "Say \"A'udhu billahi minash-shaytanir-rajim, Bismillahir-Rahmanir-Rahim,\" then recite Surat al-Fatiha from beginning to end. Al-Fatiha must be recited in every rak'ah of the prayer.",
+   "arapca": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ"
+  },
+  "vitir.vitir.6": {
+   "ad": "AN ADDITIONAL SURAH",
+   "acik": "After al-Fatiha, recite a short surah or a few more verses from the Qur'an — this addition is called the zamm-i surah. For beginners, short surahs such as al-Kawthar, al-Ikhlas, al-Falaq, or an-Nas are recommended.",
+   "arapca": ""
+  },
+  "vitir.vitir.7": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "vitir.vitir.8": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "vitir.vitir.9": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "vitir.vitir.10": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "vitir.vitir.11": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "vitir.vitir.12": {
+   "ad": "RISING FOR THE SECOND RAK'AH",
+   "acik": "The Thana is not repeated; continue with the Basmala, al-Fatiha, and a surah.",
+   "arapca": ""
+  },
+  "vitir.vitir.13": {
+   "ad": "AL-FATIHA AND A SURAH (2ND RAK'AH)",
+   "acik": "Recite the Basmala and al-Fatiha, then recite a surah.",
+   "arapca": ""
+  },
+  "vitir.vitir.14": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "vitir.vitir.15": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "vitir.vitir.16": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "vitir.vitir.17": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "vitir.vitir.18": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "vitir.vitir.19": {
+   "ad": "THE MIDDLE SITTING (TASHAHHUD)",
+   "acik": "Sit after the second prostration, before standing up. Only the Tashahhud is recited; the Salli-Barik supplications and the salam are NOT recited in this sitting, because the prayer is not yet complete. During the phrase \"Ash-hadu an la ilaha illallah,\" raise the right index finger and then lower it.",
+   "arapca": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ"
+  },
+  "vitir.vitir.20": {
+   "ad": "RISING FOR THE THIRD RAK'AH",
+   "acik": "Stand up while saying \"Allahu Akbar.\" The most important distinction of Witr appears in this third rak'ah: AFTER al-Fatiha and a surah, and BEFORE bowing, the Qunut Takbir is made.",
+   "arapca": ""
+  },
+  "vitir.vitir.21": {
+   "ad": "AL-FATIHA AND A SURAH (3RD RAK'AH)",
+   "acik": "Recite the Basmala and al-Fatiha, then add a surah (the Qunut supplication will follow after this — the hands are still folded).",
+   "arapca": ""
+  },
+  "vitir.vitir.22": {
+   "ad": "THE QUNUT TAKBIR",
+   "acik": "After the surah, and BEFORE bowing into ruku, raise the hands to ear level while saying \"Allahu Akbar\" and fold them again. This takbir is called the Qunut Takbir and must not be confused with the ruku takbir.",
+   "arapca": "اللَّهُ أَكْبَرُ"
+  },
+  "vitir.vitir.23": {
+   "ad": "THE QUNUT SUPPLICATION",
+   "acik": "With the hands folded, recite the Qunut supplication: \"Allahumma inna nasta'inuka...\" If it is not known by heart, the \"Rabbana atina\" supplication may also be recited.",
+   "arapca": "اللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ"
+  },
+  "vitir.vitir.24": {
+   "ad": "BOWING (RUKU)",
+   "acik": "Bow while saying \"Allahu Akbar\"; place the hands on the knees, keep the back and head in a straight line, and direct the gaze toward the toes. In this position, say \"Subhana Rabbiyal-Azim\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "vitir.vitir.25": {
+   "ad": "STANDING AFTER RUKU (QAWMAH)",
+   "acik": "Rise fully from ruku and stand upright. While rising, say \"Sami' Allahu liman hamidah,\" and complete it with \"Rabbana lakal-hamd\" once fully upright. This brief standing is the Qawmah and must not be skipped.",
+   "arapca": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ رَبَّنَا لَكَ الْحَمْدُ"
+  },
+  "vitir.vitir.26": {
+   "ad": "THE FIRST PROSTRATION (SUJUD)",
+   "acik": "Prostrate while saying \"Allahu Akbar\" — placing the knees down first, then the hands, then the forehead and nose. In prostration, say \"Subhana Rabbiyal-A'la\" at least 3 times.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "vitir.vitir.27": {
+   "ad": "SITTING BETWEEN THE TWO PROSTRATIONS (JALSAH)",
+   "acik": "Rise from prostration while saying \"Allahu Akbar\" and sit briefly. Place the hands on the knees and keep the back upright. No specific supplication is recited in this brief sitting — simply pause calmly.",
+   "arapca": ""
+  },
+  "vitir.vitir.28": {
+   "ad": "THE SECOND PROSTRATION",
+   "acik": "Prostrate again while saying \"Allahu Akbar,\" saying \"Subhana Rabbiyal-A'la\" at least 3 times, as in the first prostration. With the two prostrations, one rak'ah is complete.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْأَعْلَى"
+  },
+  "vitir.vitir.29": {
+   "ad": "THE FINAL SITTING (TASHAHHUD)",
+   "acik": "Sit after the second prostration of the final rak'ah. Recite the Tashahhud from beginning to end. During the phrase \"Ash-hadu an la ilaha illallah,\" raise the right index finger and then lower it. This sitting is one of the most important parts of the prayer and must not be rushed.",
+   "arapca": "التَّحِيَّاتُ لِلَّهِ وَالصَّلَوَاتُ وَالطَّيِّبَاتُ"
+  },
+  "vitir.vitir.30": {
+   "ad": "THE SALLI AND BARIK SUPPLICATIONS",
+   "acik": "After the Tashahhud, recite the Allahumma Salli supplication, followed by the Allahumma Barik supplication. A short additional supplication such as Rabbana atina may optionally be added.",
+   "arapca": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ / اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ"
+  },
+  "vitir.vitir.31": {
+   "ad": "THE CLOSING SALUTATIONS (SALAM)",
+   "acik": "Turn the face to the right first, saying \"As-salamu alaykum wa rahmatullah,\" then turn the face to the left and repeat the same phrase. The prayer ends as the salam is given to the left.",
+   "arapca": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ"
+  },
+  "bayram.bayram.1": {
+   "ad": "INTENTION AND THE FIRST TAKBIR",
+   "acik": "Make the intention for the Eid prayer and begin the prayer by saying \"Allahu Akbar\" along with the imam; fold the hands and recite the Thana.",
+   "arapca": "اللَّهُ أَكْبَرُ"
+  },
+  "bayram.bayram.2": {
+   "ad": "THREE ADDITIONAL TAKBIRS (1ST RAK'AH)",
+   "acik": "After the Thana, and BEFORE al-Fatiha, say \"Allahu Akbar\" 3 more times, raising the hands and letting them fall to the sides each time (on the third takbir, fold the hands). These are the additional takbirs specific to the Eid prayer.",
+   "arapca": ""
+  },
+  "bayram.bayram.3": {
+   "ad": "AL-FATIHA AND A SURAH (1ST RAK'AH)",
+   "acik": "The imam recites al-Fatiha and a surah aloud, and the congregation listens.",
+   "arapca": ""
+  },
+  "bayram.bayram.4": {
+   "ad": "RUKU AND PROSTRATIONS (1ST RAK'AH)",
+   "acik": "Go into ruku, rise, and perform the two prostrations as in a normal prayer.",
+   "arapca": "سُبْحَانَ رَبِّيَ الْعَظِيمِ"
+  },
+  "bayram.bayram.5": {
+   "ad": "RISING AND RECITATION FOR THE SECOND RAK'AH",
+   "acik": "Stand up; al-Fatiha and a surah are recited by the imam.",
+   "arapca": ""
+  },
+  "bayram.bayram.6": {
+   "ad": "THREE ADDITIONAL TAKBIRS (2ND RAK'AH)",
+   "acik": "BEFORE going into ruku, again say \"Allahu Akbar\" 3 times, raising the hands and letting them fall each time, then bow into ruku with the ruku takbir.",
+   "arapca": ""
+  },
+  "bayram.bayram.7": {
+   "ad": "RUKU, PROSTRATIONS, THE FINAL SITTING, AND THE SALAM",
+   "acik": "After the ruku and prostrations, sit and recite the Tashahhud, Salli, and Barik, then give the salam.",
+   "arapca": "السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ"
+  },
+  "bayram.bayram.8": {
+   "ad": "THE KHUTBAH",
+   "acik": "After the salam, the imam delivers the khutbah; in the Eid prayer, the khutbah is delivered AFTER the obligatory prayer (unlike Friday prayer), and listening to it is sunnah.",
+   "arapca": ""
+  },
+  "teravih.teravih.1": {
+   "ad": "TIME AND INTENTION",
+   "acik": "After performing the obligatory Isha prayer and its sunnah (if prayed), make the intention for Tarawih. It is a sunnah specific to the month of Ramadan.",
+   "arapca": ""
+  },
+  "teravih.teravih.2": {
+   "ad": "PERFORMING IT IN SETS OF 2 RAK'AHS",
+   "acik": "Each set of 2 rak'ahs is performed separately like a normal prayer (intention, opening takbir, Thana, al-Fatiha + surah, ruku, prostrations, sitting, salam) and completed with the salam.",
+   "arapca": ""
+  },
+  "teravih.teravih.3": {
+   "ad": "NUMBER OF REPETITIONS",
+   "acik": "This 2-rak'ah prayer is repeated 10 times to complete a total of 20 rak'ahs. If prayed in congregation, continue by following the imam.",
+   "arapca": ""
+  },
+  "teravih.teravih.4": {
+   "ad": "A BRIEF REST EVERY 4 RAK'AHS",
+   "acik": "Traditionally, a short rest is taken every 4 rak'ahs, sitting or sending blessings upon the Prophet; this is not obligatory (wajib) — it is for ease.",
+   "arapca": ""
+  },
+  "teravih.teravih.5": {
+   "ad": "WITR AFTER TARAWIH",
+   "acik": "After Tarawih is completed, the 3-rak'ah Witr prayer is performed if it has not already been prayed.",
+   "arapca": ""
+  },
+  "teheccud.teheccud.1": {
+   "ad": "WAKING AND PREPARATION",
+   "acik": "Rise in the last third of the night (after sleeping) and renew the ablution (wudu). Performing it, even with a small number of rak'ahs, is praised in the Qur'an and hadith and is a highly virtuous prayer.",
+   "arapca": ""
+  },
+  "teheccud.teheccud.2": {
+   "ad": "INTENTION",
+   "acik": "Make the intention for the Tahajjud (night) prayer. It may be started with a minimum of 2 rak'ahs.",
+   "arapca": ""
+  },
+  "teheccud.teheccud.3": {
+   "ad": "PERFORMING IT IN SETS OF 2 RAK'AHS",
+   "acik": "It is performed in sets of 2 rak'ahs like a normal supererogatory (nafl) prayer (intention, opening takbir, al-Fatiha + surah, ruku, prostrations, sitting, salam).",
+   "arapca": ""
+  },
+  "teheccud.teheccud.4": {
+   "ad": "LONGER RECITATION",
+   "acik": "In the night prayer, it is recommended to recite longer surahs and to pray unhurriedly, with humility (khushu); however, it may also be performed with short surahs.",
+   "arapca": ""
+  },
+  "teheccud.teheccud.5": {
+   "ad": "THE DESIRED NUMBER OF RAK'AHS",
+   "acik": "It may be continued from 2 rak'ahs up to 12 rak'ahs (in sets of 2); the Witr prayer is added at the end if it has not already been performed.",
+   "arapca": ""
+  },
+  "teheccud.teheccud.6": {
+   "ad": "SUPPLICATION AFTER THE PRAYER",
+   "acik": "Make a sincere supplication after the prayer; Qur'anic supplications such as \"Rabbana atina fid-dunya hasanatan...\" may be recited.",
+   "arapca": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً"
+  },
+  "duha.duha.1": {
+   "ad": "TIME",
+   "acik": "It begins about 45-50 minutes after sunrise (once the sun has risen and begun to warm) and continues until midday.",
+   "arapca": ""
+  },
+  "duha.duha.2": {
+   "ad": "INTENTION",
+   "acik": "Make the intention for the Duha (forenoon) prayer.",
+   "arapca": ""
+  },
+  "duha.duha.3": {
+   "ad": "PERFORMING IT IN SETS OF 2 RAK'AHS",
+   "acik": "It is performed in sets of 2 rak'ahs like other supererogatory prayers: intention, opening takbir, al-Fatiha + surah, ruku, prostrations, sitting, salam.",
+   "arapca": ""
+  },
+  "duha.duha.4": {
+   "ad": "NUMBER OF RAK'AHS",
+   "acik": "It may be performed with a minimum of 2 and a maximum of 12 rak'ahs; 2 or 4 rak'ahs is the most common practice.",
+   "arapca": ""
+  },
+  "evvabin.evvabin.1": {
+   "ad": "TIME",
+   "acik": "It is the time immediately after performing the obligatory (fard) Maghrib prayer and its 2-rak'ah sunnah.",
+   "arapca": ""
+  },
+  "evvabin.evvabin.2": {
+   "ad": "INTENTION",
+   "acik": "Make the intention for the Awwabin prayer.",
+   "arapca": ""
+  },
+  "evvabin.evvabin.3": {
+   "ad": "PERFORMING IT IN SETS OF 2 RAK'AHS",
+   "acik": "As with other supererogatory prayers, it is performed in sets of 2 rak'ahs, repeated 3 times for a total of 6 rak'ahs.",
+   "arapca": ""
+  },
+  "evvabin.evvabin.4": {
+   "ad": "SUPPLICATION AFTER THE PRAYER",
+   "acik": "At the end of each 2 rak'ahs, or after all of them, supplicate by saying \"Rabbighfirli\" (My Lord, forgive me).",
+   "arapca": "رَبِّ اغْفِرْ لِي"
+  },
+  "hacet.hacet.1": {
+   "ad": "TIME AND ABLUTION",
+   "acik": "It is performed at any time outside the disliked (makruh) times, after performing the ablution (wudu) properly.",
+   "arapca": ""
+  },
+  "hacet.hacet.2": {
+   "ad": "INTENTION",
+   "acik": "Begin the prayer with the intention of turning to Allah to have a need met or a difficulty resolved.",
+   "arapca": ""
+  },
+  "hacet.hacet.3": {
+   "ad": "PERFORMING 2-12 RAK'AHS",
+   "acik": "It is performed in sets of 2 rak'ahs, like other supererogatory prayers (intention, opening takbir, al-Fatiha + surah, ruku, prostrations, sitting, salam).",
+   "arapca": ""
+  },
+  "hacet.hacet.4": {
+   "ad": "THE PRAYER OF NEED SUPPLICATION",
+   "acik": "After the prayer, recite the supplication \"La ilaha illallahul-Halimul-Karim...\" or a sincere personal supplication describing one's own need.",
+   "arapca": "لَا إِلَهَ إِلَّا اللَّهُ الْحَكِيمُ الْكَرِيمُ"
+  },
+  "hacet.istihare.1": {
+   "ad": "TIME",
+   "acik": "It is performed before making an important decision, preferably right before sleeping after Isha.",
+   "arapca": ""
+  },
+  "hacet.istihare.2": {
+   "ad": "INTENTION",
+   "acik": "Make the intention for the Istikhara prayer: asking Allah to show what is best regarding the decision to be made.",
+   "arapca": ""
+  },
+  "hacet.istihare.3": {
+   "ad": "PERFORMING 2 RAK'AHS",
+   "acik": "2 rak'ahs are performed like a normal supererogatory prayer: intention, opening takbir, al-Fatiha + surah, ruku, prostrations, final sitting, salam.",
+   "arapca": ""
+  },
+  "hacet.istihare.4": {
+   "ad": "THE ISTIKHARA SUPPLICATION",
+   "acik": "After the prayer, recite the Istikhara supplication: \"Allahumma inni astakhiruka bi-'ilmika...\" If it is not known by heart, one may also supplicate using its Turkish meaning.",
+   "arapca": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ"
+  },
+  "hacet.istihare.5": {
+   "ad": "GOING TO SLEEP",
+   "acik": "After the supplication, sleep with a pure heart, facing the Qibla if possible. It is believed that clarity about the decision will come through the ease or hesitation felt in the heart — this does NOT require seeing a dream.",
+   "arapca": ""
+  }
+ }
+}
